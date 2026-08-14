@@ -1,0 +1,783 @@
+Source 1,IVR_CCAIRoute.doc,,,,,Queue Correct /New Queue,New Skill,Updated Date
+Source 2,IVR_TSA_Transfer Notes ,,,,,,,
+,,,,,,,,
+Removed,"• IVR_Embargo / ToState Embargo_6070_AddressCCAICaller
+• If NetworkType = Copper_L conditions",,,,,,,
+,,,,,,,,
+LEGACY SYSTEM: GENESYS,,,,,,,,
+SET UP: SEND INFORMATION FROM DIALOGFLOW TO GENESYS,,,,,"ONIX:
+
+The routing logic will be added to the Brightspeed Assistant VA so there will be no need to transfer out",,,
+,Current connection between Dialogflow and Genesys,DNIS : +1 833-365-3429,,,,,,
+,,,,,,,,
+,,,,,,,,
+,API call to send data to Genesys,,,,,,,
+,"Dialogflow - is SET; Genesys is GET
+(CCAI/Dialogflow will ""set"" the data, and Genesys will ""get"" it)",,,,,,,
+,"Brightspeed Assistant > RouteToAgent > Set Parameters
+https://apgx-dev.brightspeed.com/ccsdataservice/api/v1/setAttachdataByTn",,,,,,,
+,,,,,,,,
+,,,,,,,,
+,"
+Get Attach data
+
+API (DataSrvc_getAttachdataByTN_V2) details",https://api-pr.brightspeed.com/ccsdataservice/api/v1/getAttachdataByTn/${input.TN}/${input.ConversationID},"NOTES
+
+[Lucy 14 May] What information precisely is returned by the API DataSrvc_getAttachdataByTN_V2, (https://api-pr.brightspeed.com/ccsdataservice/api/v1/getAttachdataByTn/$)? 
+
+[Shilpa 15 May]  transfer_intent, GetAttachedData_ReturnStatus, CustomerAccountType, NetworkType, Language, State, Caller_intent, AccountNumber, CallID, Authentication, CCAIDNIS, CustSalesType, FiberTransfer, Products, FiberSelfServe, AccountStatus, ToModule, UserQuery, FourGTransfer, PendingOrder, CancelOrder, TaxResponse, NetworkTypeClassification, CustomerSince, RepeatCaller, PremiumPathFiber, AuthMethod, Pending MoveOrder",,,,,
+,Use the API DataSrvc_getAttachdataByTN_V2 from CCAI to query the information in Genesys,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,If UNABLE to fetch the attach data,"Transfer the call to 
+ RouteIntent GDIFFLCRES and 
+ ToState ""Transfer_6425_Center_Status"" 
+ in IVR_TSA_Transfer flow","NOTES
+
+[Shilpa 7 May] Route Intent is set in Genesys for the respective transfer_intent that we get from DialogFlow.
+
+[Lucy 8 May] Is that done by an API? Or is there a database that holds all the transfer_intents and corresponding routeintents?
+ 
+[Shilpa 11 May] - all RouteIntents being used are listed in the IVR_CCAIRoute doc*. The Dialogflow CX transfer_intent is used to define the RouteIntent. 
+!! The term 'RouteIntent' is used in both Genesys and Dialogflow, but they refer to different things
+
+* All the information on this tab derives from IVR_CCAIRoute.doc",,"ONIX:
+
+Assign RouteIntent GDIFFLCRES and transfer to ToState ""Transfer_6425_Center_Status""",,,
+,,,,,,,,
+,,,,,,,,
+,If ABLE to fetch the attach data,,,,,,,
+,Check for Language and CustomerType,Action & Routing,DIALOGFLOW,,,,,
+Condition,"If 
+Language = Spanish AND 
+(CustomerType = Small Business or
+ CustomerType = MDU or 
+ CustomerType = Business or 
+ CustomerType = Enterprise)","Set as SMBUS(Small Business) and 
+ Route to Spanish Caller","$session.params.language = ""es""
+ parameter name: cust_type; value: SMBUS",,"ONIX:
+
+Add & Perform this Logic within the VA",,,
+,,,,,,,,
+Condition,"If 
+ Language = Spanish","Set as RES(Residential) and 
+ Route to Spanish Caller","$session.params.language = ""es""
+ parameter name: cust_type; value: RES",,,,,
+,,,,,,,,
+Condition,"If 
+ Language = English AND 
+(CustomerType = Small Business or
+ CustomerType = MDU or 
+ CustomerType = Business or 
+ CustomerType = Enterprise)","Set as SMBUS(Small Business) and 
+ Route to English Caller","$session.params.language = ""en""
+ parameter name: cust_type; value: SMBUS",,,,,
+,,,,,,,,
+By Default,,"Set as RES(Residential) and 
+ Route to English Caller","$session.params.language = ""en""
+ parameter name: cust_type; value: RES",,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+ROUTES FOR ENGLISH CALLER,,,,,,,,
+1,,,,,,,,
+,,Action & Routing,Merge conditions,,,,,
+"TOP LEVEL 
+ Condition","If 
+ PremiumPathFiber = RepairInstallation OR 
+ PremiumPathFiber = HighChurnCustomer",,"$session.params.PremiumPathFiber = ""RepairInstallation"" OR 
+$session.params.PremiumPathFiber = ""HighChurnCustomer""",,,,,
+,,,,,,,,
+Condition,"If 
+ PremiumPathFiber = Eligible OR
+ PremiumPathFiber = RepairInstallation OR
+ PremiumPathFiber = HighChurnCustomer",Set Premium Customer = true," NEEDS TO BE SET IN DIALOGFLOW (ONIX)
+parameter name: premium_customer; value: ""true""",,,,,
+,,,,,,,,
+Condition,"If 
+ transfer_intent = Repair AND
+ Premium Customer = true",Get the EWT(Estimated Wait Time) of Queue TS_F_CD_1STPREMPATH90_VXI_PHI,,"Timestamp can be taken from Dialogflow
+
+
+queue new name: Tech Support Fiber Premium Path  (ref: genesys-queues-lobs (1).xlsx)","ONIX:
+
+EWT - pull info from CCaaS",,,
+"Nested 
+ Condition","If 
+ EWT >=0 AND <90 seconds","Evaluate the Schedule: 
+ 8am to 8 pm EST Mon-Fri 
+ 8am to 5 pm EST Sat and Sun","NEED to do API?
+
+[CG] yes, CCaaS api for HOO","NOTES
+ 
+ [Lucy 27 May] may not require HOOPs - can use Python to check time","ONIX:
+
+HOOPs - pull info from CCaaS",,,
+,,,,$request.time.current.day-of-week >= 1 AND $request.time.current.day-of-week <= 5 AND $request.time.current.hour >= 8 AND $request.time.current.hour < 17,,,,
+Schedule = Open,,,,,,,,
+,,Action & Routing,,,,,,
+Condition,"If 
+ Schedule is open AND
+ PremiumPathFiber = Eligible","Transfer to the Queue TS_F_CD_1STPREMPATH90_VXI_PHI and 
+ Skill BRSPD_CD_FIBER_PREMPATH","Whisper message: 
+ 90 day premium path","Queue:
+Tech Support Fiber Premium Path","NOTES
+
+[Shilpa 15 May] See Inqueue treatment for this queue at end of document",yes,,
+OR,,,,,,,,
+Condition,"If 
+ Schedule is open AND
+ PremiumPathFiber = RepairInstallation","Transfer to the Queue  TS_F_CD_1STPREMPATH90_VXI_PHI and 
+ Skill BRSPD_CD_FIBER_PREMPATH","Whisper message: 
+ Installation Guarantee","Queue:
+Tech Support Fiber Premium Install Guarantee",,yes,,
+OR,,,,,,,,
+Condition,"If 
+ Schedule is open AND
+ PremiumPathFiber = HighChurnCustomer","Transfer to the Queue  TS_F_CD_1STPREMPATH90_VXI_PHI and 
+ Skill BRSPD_CD_FIBER_PREMPATH","Whisper message: 
+ Churn Risk Customer","Queue:
+Tech Support Fiber Premium Churn Propensity",,yes,,
+OR,,,,,,,,
+Condition,"If 
+ EWT is not >=0 AND <90 seconds","Transfer the call to Flow
+ IVR_TSA_Transfer with 
+ GetRouteCode_RouteGroup = BRSPD FBR and 
+ ToState= Transfer_6600_Repair_Route","Transfer to
+
+NEW QUEUE:
+Tech Support Residential Fiber
+
+SKILL
+TS_RES_FIBER
+","Queue:
+Tech Support Residential Fiber","NOTES
+
+[Shilpa 11 May] This is for Schedule Open
+
+GetRouteCode_RouteGroup
+This is derived from an API - CCSPGCP_PROD_getGenesysRouteCodeDetails(https://api-pr.brightspeed.com/ccai-data-api-gcp-prod/getGenesysRouteCodeDetails 
+ 
+This also brings back the Queue and Skill Information (Transfer_6509 - IVR_TSA_Transfer flow)
+
+!! This API is being made available to Onix",yes,,
+OR,,,,,,,,
+By Default,,"Transfer to the Queue  TS_F_CD_1STPREMPATH90_VXI_PHI and 
+ Skill BRSPD_CD_FIBER_PREMPATH","Whisper message: 
+ null","Queue:
+Tech Support Fiber Premium Path",,yes,,
+,,,,,,,,
+Schedule = Closed,,,,,,,,
+Condition,"If 
+ Schedule is closed","Transfer the call to Flow
+ RPR_Router with 
+ Hoop_Status as Closed and 
+ Reason group as BRSPD FBR","[11 june Lucy] See Line 23, tab BRSPD FBR in ReviewCopy_RPR_Router Notes (1).xlsx","Queue
+Tech Support Residential Fiber","NOTES
+
+[Shilpa 11 May] RPR_Router = Dynamic routing",yes,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+2,,,,,,,,
+"TOP LEVEL 
+ Condition","If 
+ transfer_intent = Saves AND
+ PremiumPathFiber = HighChurnCustomer","Note: 
+[Lucy 6 August] Updated queue name - see Column G
+[Lucy 13 July] 
+Consolidated Queue: Saves Fiber Residential",,,"NOTES
+
+[Shilpa 11 May] Only the Top Level and this nested condtion, plus the default route are valid",,,
+"Nested 
+ Condition","If 
+ EWT is >=0 AND <=90 seconds","Transfer the call to the Queue 
+ CSC_FC_saves_VXI_GU and 
+ Skills 
+ MM_Saves_CPM1 and 
+ MM_Saves_CPM2","Whisper message: 
+ Churn Risk Customer","Queue:
+Saves Fiber Residential","NOTES
+
+[Shilpa 15 May] See Inqueue treatment for this queue at end of document",Saves Fiber CPM Residential,"Saves CPM1, Saves CPM2",6 August
+ELSE,,,,,,,,
+"
+ Default","If 
+ EWT is not <=0 and <=90 seconds
+ (for Queue CSC_FC_SAVES_QF_GUY)","Transfer the call to Flow
+ IVR_TSA_Transfer with 
+ ToState = Transfer_6595_MM_Route 
+ (for Queue CSC_FC_SAVES_QF_GUY)","QUEUE:
+PremiumCPMSaves
+
+SKILL/s
+CPM Fiber Care1, CPM Fiber Care2","Transfer_6595_MM_Route 
+ (see IVR_TSA_Transfer Notes document https://brightspeed.sharepoint.com/:x:/r/sites/CCSWFMPartners/Shared%20Documents/2025-2026%20Call%20Flows/IVR_TSA_Transfer%20Notes.xlsx?d=wa426c670d5e442fb839ecd657e315e61&csf=1&web=1&e=CKmJTJ )",,Saves Fiber PremPath Residential,Saves PremPath1,6 August
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+3,,,,,,,,
+"TOP LEVEL 
+ Condition","If 
+ transfer_intent = Care/Bill AND 
+ premium_customer =True","Transfer the call to Flow 
+ IVR_TSA_Transfer with 
+ ToState = Transfer_6595_MM_Route  and 
+ GetRouteCode_Routegroup = PremiumCare","QUEUE:
+Saves Fiber PremPath Residential
+
+SKILL/s
+Saves PremPath1, Saves PremPath2","Transfer_6595_MM_Route 
+ (see IVR_TSA_Transfer Notes document https://brightspeed.sharepoint.com/:x:/r/sites/CCSWFMPartners/Shared%20Documents/2025-2026%20Call%20Flows/IVR_TSA_Transfer%20Notes.xlsx?d=wa426c670d5e442fb839ecd657e315e61&csf=1&web=1&e=CKmJTJ )",,yes,,
+ELSE,,,,,"NOTES
+
+[Shilpa 11 May] This is all part of one condition, ie, Top Level Condition and a Default route",,,
+"Default
+ Scenario",,"Transfer the call to Flow 
+ IVR_TSA_Transfer with 
+ ToState = Transfer_6595_MM_Route","QUEUE:
+Saves Fiber PremPath Residential
+
+SKILL/s
+Saves PremPath1, Saves PremPath2",,,yes,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+4,,,,,,,,
+"TOP LEVEL 
+ Condition","If 
+ PremiumPathFiber != Eligible OR 
+ PremiumPathFiber != RepairInstallation OR 
+ PremiumPathFiber != HighChurnCustomer",Set Premium Customer = false,,,,,,
+OR,,,,,,,,
+Condition,"If 
+ caller_intent = Damage","Transfer the call to Flow 
+ IVR_TSA_Transfer with 
+ GetRouteCode_RouteGroup = RPR_ECV and 
+ ToState = Transfer_6600_Repair_Route and 
+ IsDTPCaller = Y","QUEUE:
+Tech Support Non Customer Damage
+
+SKILL/s
+TS_Damage","Transfer_6600_Repair_Route
+ (see IVR_TSA_Transfer Notes document https://brightspeed.sharepoint.com/:x:/r/sites/CCSWFMPartners/Shared%20Documents/2025-2026%20Call%20Flows/IVR_TSA_Transfer%20Notes.xlsx?d=wa426c670d5e442fb839ecd657e315e61&csf=1&web=1&e=CKmJTJ )","NOTES
+
+[Shilpa 15 May] IsDTPCaller = Y indicates that this is a Damage call. This is a value set in Genesys
+
+Dialogflow: caller_intent = damage. Pass to Genesys
+Genesys: Change IsDTPCaller value to 'Y'
+Genesys: Transfer to RPR_Router call flow - find corresponding path for 'IsDTPCaller = Y",yes,,
+,,,,,,,,
+OR,,,,,,,,
+Condition,"If 
+Networktype = XGSPON or
+Networktype = GPON or
+Networktype = BPON","Check for the transfer_intent and 
+ Route to corresponding RouteIntent and 
+ ToState in IVR_TSA_Transfer flow",,,,,,
+,TRANSFER_INTENT TABLE - 1,,,,,,,
+,transfer_intent,RouteIntent,ToState,Comments,"NOTES
+
+[Shilpa 15 May] RouteIntent prefixed by BRSPD = Fiber",,,
+,"transfer_intent = Order or 
+transfer_intent = Sales",BRSPDSLS,Transfer_6425_Center_Status,,,,,
+,"transfer_intent = Cancel or 
+transfer_intent = Saves",BRSPDCAN,Transfer_6425_Center_Status,,,,,
+,Bill,BRSPDBILL,Transfer_6425_Center_Status,,,,,
+,Payment,BRSPDPAY,Transfer_6425_Center_Status,,,,,
+,Move,BRSPDMOV,Transfer_6425_Center_Status,,,,,
+,Change,BRSPDCHG,Transfer_6425_Center_Status,,,,,
+,BRSPDPEND,BRSPDPEND,Transfer_6425_Center_Status,,,,,
+,Default,BRSPDGEN,Transfer_6425_Center_Status,,,,,
+,,,,,,,,
+,"transfer_intent = Repair AND 
+FourGTransfer = TRUE",,Transfer_6425_Center_Status,,,,,
+,Repair,,,Follow Repair English Route,,,,
+OR,,,,,,,,
+Condition,"If 
+ NetworkType = 4GLTE","Check for the transfer_intent and 
+ Route to corresponding RouteIntent and 
+ ToState in IVR_TSA_Transfer flow",,,,,,
+,TRANSFER_INTENT TABLE - 3,,,,,,,
+,transfer_intent,RouteIntent,ToState,,,,,
+,Care,BRSPDGEN,Transfer_6425_Center_Status,,,,,
+,Repair,BRSPD FBR,Transfer_6600_Repair_Route,,,,,
+,Default,BRSPDGEN,Transfer_6425_Center_Status,,,,,
+,,,,,,,,
+Condition,"transfer_intent = Repair AND 
+FourGTransfer = TRUE",,Transfer_6425_Center_Status,,,,,
+"Nested 
+Condition","If FourGTransfer = True AND 
+CustomerAccountType = Residential AND 
+NetworkType = 4GLTE ","Transfer to the queue BRSPD_2a AND 
+GetRouteCode_RouteGroup = 4GTransfer
+(Need dynamic Routing) 
+[Lucy 17 July] queue and skill name checked - correct",         ,"QUEUE:
+4G Care Residential
+
+SKILL/s
+4G Care1, 4G Care2","NOTES
+
+[Shilpa 15 May] Only for English caller route",yes,,
+Else,,"Transfer to Flow 
+IVR_TSA_Transfer with 
+ToState as 
+Transfer_6425_Center_Status",,,,,,
+,,,,,,,,
+OR,,,,,,,,
+Condition,"If 
+ transfer_intent = GPENDLCRES","Transfer the call to Flow IVR_TSA_Transfer with 
+RouteIntent GPENDLCRES and 
+ToState Transfer_6425_Center_Status",,,"NOTES
+
+[Lucy 13 May] This GPENDLCRES is coming from Dialogflow. It is also used in Genesys",,,
+OR,,,,,,,,
+Default,"If
+ Network type is ""Copper ""","Screenpop = 
+ ServiceNow_New_DisableScreenpopup_prod and
+ Refer to transfer_intent table",,,"NOTES
+
+[14 May] PM reported that Kevin Soriano had resolved screen pop issue",,,
+ELSE,,,,,,,,
+,Refer to transfer_intent table,"Check for the transfer_intent and 
+ Route to corresponding RouteIntent and 
+ ToState in IVR_TSA_Transfer flow",,"Network type is Copper - see RouteIntent begins with 'G'
+[Fiber ones begin with BRSPD]",,,,
+,TRANSFER_INTENT TABLE - 4,,,,,,,
+,transfer_intent,RouteIntent(Based on Residential/Business customers),ToState,Comments,,,,
+,Cancel,"If Residential customer 
+ set RI = GDISCLCRES
+",Transfer_6425_Center_Status,,,,,
+,Cancel,"If 
+Business customer
+ GDISCLCSMBUS",Transfer_6425_Center_Status,,"NOTES
+
+[Lucy 10 May] Many of these RouteIntents are not referenced in Transfer_6425_Center_Status - where should they be routed?
+
+[Shilpa 11 May] Transfer to xfer route 6425 is to get the HOOPs",,,
+,Bill,"If Residential customer 
+ set RI = GBILLLCRES
+",Transfer_6425_Center_Status,,,,,
+,Bill,"
+If Business customer
+ set RI = GBILLLCSMBUS",Transfer_6425_Center_Status,,"NOTES
+
+[Shilpa 15 May] RouteIntent prefixed by G = Copper",,,
+,Payment,"If Residential customer 
+ GPAYLCRES
+ ",Transfer_6425_Center_Status,,,,,
+,Payment," 
+ If Business customer
+ GPAYLCSMBUS",Transfer_6425_Center_Status,,,,,
+,Saves,"If Residential customer 
+ GMOVELCRES
+",Transfer_6425_Center_Status,,,,,
+,Saves,"
+ If Business customer
+ GMOVELCSMBUS",Transfer_6425_Center_Status,,,,,
+,Care,"
+If Residential customer 
+ GMYACCTLCRES",Transfer_6425_Center_Status,,,,,
+,Care,"
+ 
+ If Business customer
+ GMYACCTLCSMBUS",Transfer_6425_Center_Status,,,,,
+,Change,"If Residential customer 
+ GCHGACCTLCRES
+",Transfer_6425_Center_Status,,,,,
+,Change,"
+ If Business customer
+ GCHGACCTLCSMBUS",Transfer_6425_Center_Status,,,,,
+,,,,,,,,
+,GPENDLCRES,GPENDLCRES,Transfer_6425_Center_Status,,,,,
+,Default,"If Residential customer 
+ GDIFFLCRES
+ ",Transfer_6425_Center_Status,,,,,
+,Default,"
+ If Business customer
+ GDIFFLCSMBUS",Transfer_6425_Center_Status,,,,,
+,,,,,,,,
+,"Sales and CustSalesType= Residential or
+Sales and CustSalesType= Null or
+Sales and CustSalesType= "" """,BRSPDNEW,Transfer_6425_Center_Status,"
+ 
+ What does the """" in the transfer_intent represent, (there is already a null value)?","NOTES
+
+[Shilpa 11 May] The "" "" value in the transfer_intent is required in Genesys",,,
+,,,,,"ONIX:
+
+Remove "" "" value if null condition already exists",,,
+,"transfer_intent = Repair AND 
+FourGTransfer = TRUE",,Transfer_6425_Center_Status,,,,,
+,transfer_intent = Repair,,,Follow Repair English Route,,,,
+,"Sales AND 
+CustSalesType= Business",SBGNEW,Transfer_6425_Center_Status,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+5,,,,,,,,
+"TOP LEVEL 
+ Condition","If 
+ (Networktype = XGSPON or
+ Networktype = GPON or
+ Networktype = BPON) 
+ AND 
+ PremiumPathFiber = Eligible",,,,,,,
+,,,,,,,,
+Condition,"If 
+ PremiumPathFiber = Eligible OR
+ PremiumPathFiber = RepairInstallation OR
+ PremiumPathFiber = HighChurnCustomer",Set Premium Customer = true,,,,,,
+,,,,,,,,
+Condition,"If 
+ transfer_intent is Repair AND
+ Premium Customer = true",Get the EWT(Estimated Wait Time) of Queue TS_F_CD_1STPREMPATH90_VXI_PHI,,"QUEUE
+
+Tech Support Fiber Premium Path","ONIX:
+
+EWT - pull info from CCaaS",,,
+"Nested 
+ Condition","If 
+ EWT >=0 AND <90 seconds","Evaluate the Schedule: 
+ 8am to 8 pm EST Mon-Fri 
+ 8am to 5 pm EST Sat and Sun",,,"ONIX:
+
+HOOPs - pull info from CCaaS",,,
+,,,,,,,,
+Schedule = Open,,,,,,,,
+Condition,"If 
+ Schedule is open AND
+ PremiumPathFiber = Eligible","Transfer to the Queue TS_F_CD_1STPREMPATH90_VXI_PHI and 
+ Skill BRSPD_CD_FIBER_PREMPATH","Whisper message: 
+ 90 day premium path","Queue:
+Tech Support Fiber Premium Path",,yes,,
+OR,,,,,,,,
+Condition,"If 
+ Schedule is open AND
+ PremiumPathFiber = RepairInstallation","Transfer to the Queue  TS_F_CD_1STPREMPATH90_VXI_PHI and 
+ Skill BRSPD_CD_FIBER_PREMPATH","Whisper message: 
+ Installation Guarantee","Queue:
+Tech Support Fiber Premium Install Guarantee",,yes,,
+OR,,,,,,,,
+Condition,"If 
+ Schedule is open AND
+ PremiumPathFiber = HighChurnCustomer","Transfer to the Queue  TS_F_CD_1STPREMPATH90_VXI_PHI and 
+ Skill BRSPD_CD_FIBER_PREMPATH","Whisper message: 
+ Churn Risk Customer","Queue:
+Tech Support Fiber Premium Churn Propensity",,yes,,
+OR,,,,,,,,
+By Default,,"Transfer to the Queue  TS_F_CD_1STPREMPATH90_VXI_PHI and 
+ Skill BRSPD_CD_FIBER_PREMPATH","Whisper message: 
+ null","Queue:
+Tech Support Fiber Premium Path",,yes,,
+,,,,,,,,
+Schedule = Closed,,,,,,,,
+Condition,"If 
+ Schedule is closed","Transfer the call to Flow
+ RPR_Router with 
+ Hoop_Status as Closed and 
+ Reason group as BRSPD FBR",,,"NOTES
+
+Go to RPR_Router",,,
+,,,,,,,,
+,,,,,,,,
+Condition,"If 
+ EWT is not >=0 AND <90 seconds","Transfer the call to Flow
+ IVR_TSA_Transfer with 
+ GetRouteCode_RouteGroup = BRSPD FBR and 
+ ToState= Transfer_6600_Repair_Route",,"Transfer_6600_Repair_Route 
+ (see IVR_TSA_Transfer Notes document https://brightspeed.sharepoint.com/:x:/r/sites/CCSWFMPartners/Shared%20Documents/2025-2026%20Call%20Flows/IVR_TSA_Transfer%20Notes.xlsx?d=wa426c670d5e442fb839ecd657e315e61&csf=1&web=1&e=CKmJTJ )",,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+REPAIR ENGLISH ROUTE,,,,,,,,
+"TOP LEVEL 
+ Condition","If 
+ FiberTransfer = TRUE and 
+ FiberSelfServe = BeforeSelfServe","Check if CustSalesType = Residential/NULL/"" """,,,,,,
+Condition,"If 
+ CustSalesType = Residential OR
+ CustSalesType = Null OR
+ CustSalesType = "" ""","Route the call to Flow
+ IVR_TSA_Transfer with 
+ RouteIntent =BRSPDRepairFiberSLS and 
+ ToState = Transfer_6600_Repair_Route",,,,,,
+OR,,,,,,,,
+Condition,If CustSalesType = Business,"Transfer the call to the Queue 
+ BUS_VXI_Acquisition",,"QUEUE
+ BUS_VXI_Acquisition","NOTES
+
+[Shilpa 15 May] See Inqueue treatment for this queue at end of document",yes,,
+,,,,,,,,
+,,,,,,,,
+"TOP LEVEL 
+ Condition","If 
+ FiberTransfer != TRUE and 
+ FiberSelfServe != BeforeSelfServe","Check 
+ If NetworkType = XGSPON/GPON/BPON",,,,,,
+,"If 
+ Networktype = XGSPON or
+ Networktype = GPON or
+ Networktype = BPON","Route the call to Flow IVR_TSA_Transfer with 
+ GetRouteCode_RouteGroup=BRSPD FBR and 
+ ToState = Transfer_6600_Repair_Route","(Transfer_6600_Repair_Route)
+ Transfer to RPR_Router Flow",,"NOTES
+
+Go to RPR_Router",,,
+ELSE,,,,,,,,
+,"Check for the Product and CustomerType and 
+ Route to corresponding GetRouteCode_RouteGroup and 
+ ToState in IVR_TSA_Transfer flow",,,,,,,
+,PRODUCT & CUSTOMERTYPE TABLE,,,,,,,
+,Product,CustomerType,GetRouteCode_RouteGroup,ToState,,,,
+,Internet,Residential,RPR_ECD,Transfer_6600_Repair_Route,,,,
+,Internet,Business,RPR_EBD,Transfer_6600_Repair_Route,"QUEUE:
+Tech Support Business Copper Data
+
+SKILL/s
+TS_BUS_COPPER_DATA",yes,,
+,Telephone/Default,Residential,RPR ECV NONREG,Transfer_6600_Repair_Route,"NOTES
+
+[Shilpa 7 May] 'Telephone' is the default Product setting",,,
+,Telephone/Default,Business,RPR EBV SBHB,Transfer_6600_Repair_Route,"NOTES
+
+[16 June] Waiting for info from Brightspeed",,,
+,Telephone/Default,Default,DEFAULT RES,Transfer_6600_Repair_Route,,,,
+,,,,,,,,
+,Telephone/Default,Residential and State=TX,RPR ECV REG,Transfer_6600_Repair_Route,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+ROUTE FOR SPANISH CALLER,,,,,,,,
+"TOP LEVEL 
+ Condition","If 
+ Networktype = XGSPON or
+ Networktype = GPON or
+ Networktype = BPON","Check for the transfer_intent and 
+ Route to corresponding RouteIntent and 
+ ToState in SP_IVR_TSA_Transfer flow",,,,,,
+,TRANSFER_INTENT TABLE 1 - SPANISH,,,,,,,
+,transfer_intent,RouteIntent,ToState,Comments,,,,
+,"transfer_intent = Order OR
+transfer_intent = Sales",SPBRSPDSLS,Transfer_6425_Center_Status,,,,,
+,"transfer_intent = Cancel OR
+transfer_intent = Saves",SPBRSPDCAN,Transfer_6425_Center_Status,,,,,
+,Bill,SPBRSPDBILL,Transfer_6425_Center_Status,,,,,
+,Payment,SPBRSPDPAY,Transfer_6425_Center_Status,,,,,
+,Move,SPBRSPDMOV,Transfer_6425_Center_Status,,,,,
+,Change,SPBRSPDCHG,Transfer_6425_Center_Status,,,,,
+,Default,SPBRSPDGEN,Transfer_6425_Center_Status,,,,,
+,,,,,,,,
+,Repair,,,Follow Repair Spanish Route,,,,
+,,,,,,,,
+OR,,,,,,,,
+"TOP LEVEL 
+ Condition","If 
+ NetworkType = 4GLTE","Check for the transfer_intent and 
+ Route to corresponding RouteIntent and 
+ ToState in SP_IVR_TSA_Transfer flow",,,,,,
+,TRANSFER_INTENT TABLE 3 - SPANISH,,,,,,,
+,transfer_intent,RouteIntent,ToState,,,,,
+,Care,BRSPDGEN,Transfer_6425_Center_Status,,,,,
+,Repair,BRSPD FBR,Transfer_6600_Repair_Route,,,,,
+,Default,BRSPDGEN,Transfer_6425_Center_Status,,,,,
+,,,,,,,,
+OR,,,,,,,,
+Default,,"Check for the transfer_intent and 
+ Route to corresponding RouteIntent and 
+ ToState in SP_IVR_TSA_Transfer flow",,,,,,
+,TRANSFER_INTENT TABLE 4 - SPANISH,,,,,,,
+,transfer_intent,RouteIntent(Based on Residential/Business customers),ToState,Comments,,,,
+,Sales,SPBRSPDNEW,Transfer_6425_Center_Status,,,,,
+,,,,,,,,
+,Cancel,"If Residential customer 
+GSPDISCLCRES
+",Transfer_6425_Center_Status,,,,,
+,Cancel,"
+If Business customer
+GSPDISCLCSMBUS",Transfer_6425_Center_Status,,,,,
+,Bill,"If Residential customer 
+GSPBILLLCRES
+ ",Transfer_6425_Center_Status,,,,,
+,Bill,"
+If Business customer
+GSPBILLLCSMBUS",Transfer_6425_Center_Status,,,,,
+,Payment,"If Residential customer 
+GSPPAYLCRES
+",Transfer_6425_Center_Status,,,,,
+,Payment,"
+If Business customer
+GSPPAYLCSMBUS",Transfer_6425_Center_Status,,,,,
+,Saves,"If Residential customer 
+GSPMOVELCRES
+ ",Transfer_6425_Center_Status,,,,,
+,Saves," 
+If Business customer
+GSPMOVELCSMBUS",Transfer_6425_Center_Status,,,,,
+,Care,"If Residential customer 
+GSPBILLLCRES
+",Transfer_6425_Center_Status,,,,,
+,Care,"
+If Business customer
+GSPBILLLCSMBUS",Transfer_6425_Center_Status,,,,,
+,Change,"If Residential customer 
+GSPCHGACCTLCRES
+ ",Transfer_6425_Center_Status,,,,,
+,Change,"
+If Business customer
+GSPCHGACCTLCSMBUS",Transfer_6425_Center_Status,,,,,
+,Default,"If Residential customer 
+GSPDIFFLCRES
+",Transfer_6425_Center_Status,,,,,
+,Default," 
+If Business customer
+GSPDIFFLCSMBUS",Transfer_6425_Center_Status,,,,,
+,,,,,,,,
+,Repair,,,Follow Repair Spanish Route,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+REPAIR SPANISH ROUTE,,,,,,,,
+,"If 
+Networktype = XGSPON or
+ Networktype = GPON or
+ Networktype = BPON","Transfer the call to Flow 
+ SP_IVR_TSA_Transfer with 
+ GetRouteCode_RouteGroup as BRSPD FBR and 
+ ToState = Transfer_6600_Repair_Route and 
+ SpanishCaller =Y",,,,,,
+ELSE,,,,,,,,
+,"Check for the Product and 
+ Route to corresponding GetRouteCode_RouteGroup and 
+ ToState in SP_IVR_TSA_Transfer flow",,,,,,,
+,PRODUCT & CUSTOMERTYPE TABLE SPANISH,,,,,,,
+,Product,GetRouteCode_RouteGroup,ToState,,,,,
+,Internet,RPR ECD SPANISH,Transfer_6600_Repair_Route,,,,,
+,Telephone/Default,RPR ECV SPANISH,Transfer_6600_Repair_Route,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+Inqueue for TS_F_CD_1STPREMPATH90_VXI_PHI,,"[Lucy 13 July] Note: 
+See above - there are now 3 (consolidated) queues for this one:
+Tech Support Fiber Premium Path
+Tech Support Fiber Premium Install Guarantee
+Tech Support Fiber Premium Churn Propensity",,,,,,
+,,,,,,,,
+Schedule ,8am to 8pm EST Mon-Fri; 8am to 5pm EST Sat & Sun,,,,,,,
+If Schedule is Open,Just play the hold music.,,,,,,,
+If Schedule is Closed ,Transfer to RPR_Router flow with GetRouteCode_RouteGroup as BRSPD FBR,,,,,,,
+If Schedule is Holiday/Emergency ,Disconnect the call,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+Inqueue Treatment for CSC_FC_saves_VXI_GU,,"Note:
+[Lucy 6 Aug] Updated queue names
+Lucy 13 July] 
+Consolidated Queue: Saves Fiber Residential",,,,Saves Fiber CPM Residential,"Saves CPM1, Saves CPM2",
+Schedule,"7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,,
+If Schedule is Closed/Holiday/Emergency ,"Play the message 
+""Thank you for calling BrightSpeed , our office is currently closed please call back later or visit us on the web at BrightSpeed.com""",,,,,,,
+,,,,,,,,
+If Schedule is Open,Check for the agents staffed in the queue.,,,,,,,
+If OnqueueUsers<=0,"Play the message 
+""Thank you for calling BrightSpeed. Our office is currently closed. Please call back later or visit us on the web at www.brightspeed.com. Thank you!""",,,,,,,
+,,,,,,,,
+"If Onqueue Users>0,/API Failure/Timeout",,,,,,,,
+,If Estimated wait time is set and is greater than 10 mins ,"All of our representatives are currently busy. Your anticipated wait time is greater than 10 minutes. Don’t want to wait? You can visit brightspeed.com now. Manage your account, make a payment, find answers to frequently asked questions or chat with us. To continue holding for the next available representative, please stay on the line."" 
+
+Then play the hold music mentioned below in Loop. ",,,,,,
+,,,,,,,,
+,If Estimated wait time is set and is lesser than 10 mins,"Play the prompt 
+""All of our representatives are currently busy. Don’t want to wait? You can visit brightspeed dot com now. Manage your account, make a payment, find answers to frequently asked questions or chat with us. To continue holding for the next available representative, please stay on the line."" 
+
+Then play the hold music mentioned below in Loop ",,,,,,
+,,,,,,,,
+,If Estimated Wait time is not set,Then play the hold music mentioned below in Loop ,,,,,,
+,,,,,,,,
+,Hold music,"Improving lives of our customers by connecting them to power of digital world. That's our mission and reason we are continuously investing and expanding our network to bring you faster, more reliable internet. Be sure to ask the representative about the fasted speed available to you. 
+
+Use new enhanced My Brightspeed mobile app to view and pay your bills. plus use the search tool which can give you the answers of many of your questions at your fingertips. The MyBrightspeed mobile is available now on your devices app store or you can always visit us online at brightspeed dot com. 
+
+Brightspeed is participating in FCC emergency broadband benefit program along with other service providers across the country. Household that needs low-income qualifications or may qualify for internet discounts, to get more information and see if you may qualify at brightspeed dot com. 
+
+Thank you for your continued patience, our Brightspeed representative will be with you shortly. 
+
+Did you know that you can go to brightspeed dot com to search for the answers to your questions or take care of your needs by using a simple search or clicking on the many self-help options available to you. 
+
+Bring your home up to speed with internet service from Brightspeed. It’s fast, it’s reliable and it’s secure. Stream movies or videos, listen to the music, live video chat, and play online video games with friends in real time plus with fast in home wi-fi you can connect to your devices and enjoy internet throughout your home. Ask the representative about the fastest speeds available in your area. 
+
+Your call is important to us. We appreciate your patience. A representative will be with you shortly. 
+
+brightspeed dot com makes life easy with online billing options. Pay online through your Brightspeed account, Set it and forget it with autopay and you will no longer have to remember when your bill is due, Pay your bill from anywhere you are 24x7 by using the Brightspeed app. You can decide which way works best for you. 
+
+Paperless billing is the quick convenient and easy way to receive your bill. Just let the representative know that you want to sign up for paperless billing or login to your account online or with the app and sign up with just one click. Simplify your life with paperless billing. 
+
+We apologize for wait time; a representative will be with you as quickly as possible. 
+
+Thank you for your continued patience, a representative will be with you shortly.  
+
+Use new enhanced My Brightspeed mobile app to view and pay your bills. plus use the search tool which can give you the answers of many of your questions at your fingertips. The MyBrightspeed mobile is available now on your devices app store or you can always visit us online at brightspeed dot com. 
+
+Brightspeed is participating in FCC emergency broadband benefit program along with other service providers across the country. Household that needs low-income qualifications or may qualify for internet discounts, to get more information and see if you may qualify at brightspeed dot com. 
+
+Thank you for your continued patience, our Brightspeed representative will be with you shortly. 
+
+Did you know that you can go to brightspeed dot com to search for the answers to your questions or take care of your needs by using a simple search or clicking on the many self-help options available to you. 
+
+Bring your home up to speed with internet service from Brightspeed. It’s fast, it’s reliable and it’s secure. Stream movies or videos, listen to the music, live video chat, and play online video games with friends in real time plus with fast in home wi-fi you can connect to your devices and enjoy internet throughout your home. Ask the representative about the fastest speeds available in your area. 
+
+Your call is important to us. We appreciate your patience. A representative will be with you shortly. 
+
+brightspeed dot com makes life easy with online billing options. 1. pay online through your Brightspeed account, 2. Set it and forget it with autopay and you will no longer have to remember when your bill is due, Pay your bill from anywhere you are 24x7 by using the Brightspeed app. You can decide which way works best for you. 
+
+Paperless billing is the quick convenient and easy way to receive your bill. Just let the representative know that you want to sign up for paperless billing or login to your account online or with the app and sign up with just one click. Simplify your life with paperless billing. 
+
+We apologize for wait time; a representative will be with you as quickly as possible. 
+
+Thank you for your continued patience, a representative will be with you shortly. ",,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+Inqueue for BUS_VXI_Acquisition,,,,,,,,
+Schedule,7am to 7pm CST Mon-Fri,,,,,,,
+If Schedule is Open,Play the below hold music in loop,"Improving lives of our customers by connecting them to power of digital world. That's our mission and reason we are continuously investing and expanding our network to bring you faster, more reliable internet. Be sure to ask the representative about the fasted speed available to you. 
+Use new enhanced My Brightspeed mobile app to view and pay your bills. plus use the search tool which can give you the answers of many of your questions at your fingertips. The MyBrightspeed mobile is available now on your devices app store or you can always visit us online at brightspeed dot com. 
+Brightspeed is participating in FCC emergency broadband benefit program along with other service providers across the country. Household that needs low-income qualifications or may qualify for internet discounts, to get more information and see if you may qualify at brightspeed dot com. 
+Thank you for your continued patience, our Brightspeed representative will be with you shortly. 
+Did you know that you can go to brightspeed dot com to search for the answers to your questions or take care of your needs by using a simple search or clicking on the many self-help options available to you. 
+Bring your home up to speed with internet service from Brightspeed. It’s fast, it’s reliable and it’s secure. Stream movies or videos, listen to the music, live video chat, and play online video games with friends in real time plus with fast in home wi-fi you can connect to your devices and enjoy internet throughout your home. Ask the representative about the fastest speeds available in your area. 
+Your call is important to us. We appreciate your patience.  A representative will be with you shortly. 
+brightspeed dot com makes life easy with online billing options.  Pay online through your Brightspeed account, Set it and forget it with autopay and you will no longer have to remember when your bill is due,  Pay your bill from anywhere you are 24x7 by using the Brightspeed app.  You can decide which way works best for you. 
+Paperless billing is the quick convenient and easy way to receive your bill.  Just let the representative know that you want to sign up for paperless billing or login to your account online or with the app and sign up with just one click. Simplify your life with paperless billing. 
+We apologize for wait time; a representative will be with you as quickly as possible. 
+Thank you for your continued patience, a representative will be with you shortly.  
+Use new enhanced My Brightspeed mobile app to view and pay your bills. plus use the search tool which can give you the answers of many of your questions at your fingertips. The MyBrightspeed mobile is available now on your devices app store or you can always visit us online at brightspeed dot com. 
+Brightspeed is participating in FCC emergency broadband benefit program along with other service providers across the country. Household that needs low-income qualifications or may qualify for internet discounts, to get more information and see if you may qualify at brightspeed dot com. 
+Thank you for your continued patience, our Brightspeed representative will be with you shortly. 
+Did you know that you can go to brightspeed dot com to search for the answers to your questions or take care of your needs by using a simple search or clicking on the many self-help options available to you. 
+Bring your home up to speed with internet service from Brightspeed. It’s fast, it’s reliable and it’s secure. Stream movies or videos, listen to the music, live video chat, and play online video games with friends in real time plus with fast in home wi-fi you can connect to your devices and enjoy internet throughout your home. Ask the representative about the fastest speeds available in your area. 
+Your call is important to us. We appreciate your patience.  A representative will be with you shortly. 
+brightspeed dot com makes life easy with online billing options.  1. pay online through your Brightspeed account, 2. Set it and forget it with autopay and you will no longer have to remember when your bill is due,  Pay your bill from anywhere you are 24x7 by using the Brightspeed app.  You can decide which way works best for you. 
+Paperless billing is the quick convenient and easy way to receive your bill.  Just let the representative know that you want to sign up for paperless billing or login to your account online or with the app and sign up with just one click. Simplify your life with paperless billing. 
+We apologize for wait time; a representative will be with you as quickly as possible. 
+Thank you for your continued patience, a representative will be with you shortly. ",,,,,,
+,Hold music,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+If Schedule is Closed/Holiday/Emergency,,"Play the message 
+“Thank you for calling BrightSpeed, our office is currently closed please call back later or visit us on the web at BrightSpeed.com” ",,,,,,

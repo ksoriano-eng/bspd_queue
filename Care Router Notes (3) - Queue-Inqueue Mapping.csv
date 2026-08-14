@@ -1,0 +1,33 @@
+Queue,Inqueue,Whisper,Screenpop
+COR_Cop_QF_GUY,COR_ENS_PO, - ,Secure Credit Card - AT&TV3
+COR_Cop_QF_COD,COR_ENS_PO, - ,Secure Credit Card - AT&TV3
+COR_Cop_VXI_PHI,COR_ENS_PO, - ,Secure Credit Card - AT&TV3
+COR_Fib_QF_GUY,COR_BFIBER_Inqueue, - ,ServiceNow_New_Popup_Prod
+COR_Fib_QF_COD,COR_BFIBER_Inqueue, - ,ServiceNow_New_Popup_Prod
+COR_Fib_VXI_PHI,COR_BFIBER_Inqueue, - ,ServiceNow_New_Popup_Prod
+CSC_CC_care1_FDR_PHI,MM_ENS_Care_Q,Service,Secure Credit Card - AT&TV3
+CSC_CC_care1_QF_GUY,MM_ENS_Care_Q,Service,Secure Credit Card - AT&TV3
+CSC_CC_care1_VXI_PHI,MM_ENS_Care_Q,Service,Secure Credit Card - AT&TV3
+CSC_CC_care1_VXI_GU,MM_ENS_Care_Q,Service,Secure Credit Card - AT&TV3
+CSC_FC_care1_FDR_PHI,Brspd_Care_Q, - ,ServiceNow_New_Popup_Prod
+CSC_FC_care1_QF_GUY,Brspd_Care_Q, - ,ServiceNow_New_Popup_Prod
+CSC_FC_care1_VXI_PHI,Brspd_Care_Q, - ,ServiceNow_New_Popup_Prod
+CSC_FC_care1_VXI_GU,Brspd_Care_Q, - ,ServiceNow_New_Popup_Prod
+CSC_CC_care2_FDR_PHI,MM_ENS_Care_Q,Solutions,Secure Credit Card - AT&TV3
+CSC_CC_care2_QF_GUY,MM_ENS_Care_Q,Solutions,Secure Credit Card - AT&TV3
+CSC_CC_care2_VXI_PHI,MM_ENS_Care_Q,Solutions,Secure Credit Card - AT&TV3
+CSC_CC_care2_VXI_GU,MM_ENS_Care_Q,Solutions,Secure Credit Card - AT&TV3
+CSC_FC_care2_FDR_PHI,Brspd_2a_Brspd_Care_Q, - ,ServiceNow_New_Popup_Prod
+CSC_FC_care2_QF_GUY,Brspd_2a_Brspd_Care_Q, - ,ServiceNow_New_Popup_Prod
+CSC_FC_care2_VXI_PHI,Brspd_2a_Brspd_Care_Q, - ,ServiceNow_New_Popup_Prod
+CSC_FC_care2_VXI_GU,Brspd_2a_Brspd_Care_Q, - ,ServiceNow_New_Popup_Prod
+CSC_CC_saves_FDR_PHI,MM_ENS_Care_Q,Save,Secure Credit Card - AT&TV3
+CSC_CC_saves_QF_GUY,MM_ENS_Care_Q,Save,Secure Credit Card - AT&TV3
+CSC_CC_saves_VXI_PHI,MM_ENS_Care_Q,Save,Secure Credit Card - AT&TV3
+CSC_CC_saves_VXI_GU,MM_ENS_Care_Q,Save,Secure Credit Card - AT&TV3
+CSC_FC_saves_FDR_PHI,Brspd_Care_Q,Save,ServiceNow_Popup
+CSC_FC_saves_QF_GUY,Brspd_Care_Q,Save,ServiceNow_Popup
+CSC_FC_saves_VXI_PHI,Brspd_Care_Q,Save,ServiceNow_Popup
+CSC_FC_saves_VXI_GU,Brspd_Care_Q,Save,ServiceNow_Popup
+CSC_CC_Sales_VXI_PHI,BRSPD_Acquisition_InQueue, - ,ServiceNow_New_Popup_Prod
+CSC_CC_Sales_VXI_GUA,BRSPD_Acquisition_InQueue, - ,ServiceNow_New_Popup_Prod

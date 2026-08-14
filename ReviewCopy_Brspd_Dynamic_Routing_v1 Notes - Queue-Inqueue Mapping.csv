@@ -1,0 +1,54 @@
+Queue,New Queue (Provided by Shilpa 31 July),Inqueue,Inqueue Treatment,,Tab,Inqueue
+CSC_CC_care1_FDR_PHI,4G Care Residential,MM_ENS_Care_Q,Inqueue Treatment,,Inqueue Treatment,"COR_ENS_PO, COR_BFIBER_Inqueue, MM_ENS_Care_Q"
+CSC_CC_care1_QF_GUY,Care Copper Residential,MM_ENS_Care_Q,Inqueue Treatment,,Inqueue Treatment 1,Brspd_Care_Q
+CSC_CC_care1_VXI_PHI,Care No Play Residential,MM_ENS_Care_Q,Inqueue Treatment,,Inqueue Treatment 2,Brspd_2a_Brspd_Care_Q
+CSC_CC_care1_VXI_GU,Care Total Home Support Residential,MM_ENS_Care_Q,Inqueue Treatment,,Inqueue Treatment 3,BRSPD_Acquisition_InQueue
+,Care Copper Residential Spanish,MM_ENS_Care_Q,Inqueue Treatment,,Inqueue Treatment 4,Winback_InQueue
+,4G Care Residential Spanish,MM_ENS_Care_Q,Inqueue Treatment,,Inqueue Treatment 5,BRSPD_Acquisition_InQueue_Prospect
+CSC_FC_Sales_Customer_VXI_PHI,Sales & Service Fiber Referral Residential,BRSPD_Acquisition_InQueue_SalesCustomer, Inqueue Treatment 6,,Inqueue Treatment 6,BRSPD_Acquisition_InQueue_SalesCustomer
+CSC_FC_Sales_Customer_VXI_GU,,,,,Inqueue Treatment 7,BRSPD_Acquisition_InQueue_Spanish
+CSC_FC_Sales_Customer_RUI_MX,,,,,Inqueue Treatment 8,BRSPD_Acquisition_InQueue_Spanish_Prospect
+CSC_CC_Sales_Customer_VXI_PHI,Sales & Service Fiber Eligible Residential,BRSPD_Acquisition_InQueue_SalesCustomer, Inqueue Treatment 6,,Inqueue Treatment 9,Brspd_2a_Brspd_Care_ACQ
+CSC_CC_Sales_Customer_VXI_GU,Sales & Service Marketing Residential,BRSPD_Acquisition_InQueue_SalesCustomer, Inqueue Treatment 6,,Inqueue Treatment 10,MM_ENS_Care_ACQ
+CSC_CC_Sales_Customer_RUI_MX,Sales & Service Fiber Eligible Repair Residential,BRSPD_Acquisition_InQueue_SalesCustomer, Inqueue Treatment 6,,Inqueue Treatment 11,BRSPD_Acquisition_InQueue_Spanish_Prospect_ACQ
+,Sales & Service Fiber Eligible Residential Spanish,BRSPD_Acquisition_InQueue_SalesCustomer, Inqueue Treatment 6,,,
+CSC_CC_Sales_VXI_GUA_Span,Sales Prospect New Service Residential Spanish,BRSPD_Acquisition_InQueue_Spanish_Prospect_ACQ, Inqueue Treatment 11,,,
+CSC_Sales_RUI_MX_Span,,,,,,
+CSC_FC_care2_VXI_GU,Sales & Service SO Fiber Sales Spanish,BRSPD_2a_Brspd_Care_ACQ, Inqueue Treatment 9,,,
+CSC_FC_Sales_Customer_RUI_MX_Span,,,,,,
+COR_Cop_QF_GUY,COR Pending Order Cancel Copper Residential,COR_ENS_PO,Inqueue Treatment,,,
+COR_Cop_QF_COD,COR Pending Order Copper Residential,COR_ENS_PO,Inqueue Treatment,,,
+COR_Cop_VXI_PHI,,,,,,
+CSC_FC_care1_FDR_PHI,Care Fiber CPM Residential,Brspd_Care_Q,  Inqueue Treatment 1,,,
+CSC_FC_care1_QF_GUY,Care Fiber Residential,Brspd_Care_Q,  Inqueue Treatment 1,,,
+CSC_FC_care1_VXI_PHI,Care SO Fiber,Brspd_Care_Q,  Inqueue Treatment 1,,,
+CSC_FC_care1_VXI_GU,Care Fiber Residential Spanish,Brspd_Care_Q,  Inqueue Treatment 1,,,
+,,,,,,
+CSC_CC_Sales_Prospect_VXI_PHI,Sales Prospect Winback Residential,BRSPD_Acquisition_InQueue_Prospect,Inqueue Treatment 5,,,
+CSC_CC_Sales_Prospect_RUI_MX,Sales Prospect Marketing Residential,BRSPD_Acquisition_InQueue_Prospect,Inqueue Treatment 5,,,
+,,,,,,
+,Sales Prospect New Service Residential,BRSPD_Acquisition_InQueue,  Inqueue Treatment 3,,,
+CSC_FC_saves_FDR_PHI,Saves Fiber CPM Residential,Brspd_Care_Q,  Inqueue Treatment 1,,,
+CSC_FC_saves_QF_GUY,Saves Fiber PremPath Residential,Brspd_Care_Q,  Inqueue Treatment 1,,,
+CSC_FC_saves_VXI_PHI,Saves Fiber Residential,Brspd_Care_Q,  Inqueue Treatment 1,,,
+CSC_FC_saves_VXI_GU,Saves Fiber Residential Spanish,Brspd_Care_Q,  Inqueue Treatment 1,,,
+,Care Cancel Pending Saves,Brspd_Care_Q,  Inqueue Treatment 1,,,
+COR_Fib_QF_GUY,COR Pending Order Cancel Fiber Residential,COR_BFIBER_Inqueue,Inqueue Treatment,,,
+COR_Fib_QF_COD,COR Pending Order Fiber Residential,COR_BFIBER_Inqueue,Inqueue Treatment,,,
+COR_Fib_VXI_PHI,,,,,,
+CSC_CC_saves_FDR_PHI,Saves Copper Residential,MM_ENS_Care_Q,Inqueue Treatment,,,
+CSC_CC_saves_QF_GUY,Saves Copper Spanish,MM_ENS_Care_Q,Inqueue Treatment,,,
+CSC_CC_saves_VXI_PHI,,,,,,
+CSC_CC_saves_VXI_GU,,,,,,
+CSC_CC_care2_FDR_PHI,,,,,,
+CSC_CC_care2_QF_GUY,Sales & Service Copper Upgrade Residential,MM_ENS_Care_Q,Inqueue Treatment,,,
+CSC_CC_care2_VXI_PHI,,,,,,
+CSC_CC_care2_VXI_GU,,,,,,
+CSC_CC_Sales_Customer_RUI_MX_Span,Sales & Service SO Copper Sales Spanish,MM_ENS_Care_ACQ,Inqueue Treatment 10,,,
+CSC_CC_Sales_Winback_MKTG_VXI_PHI,Sales Prospect Winback Marketing Residential,Winback_InQueue,Inqueue Treatment 4,,,
+CSC_CC_Sales_Winback_MKTG_RUI_MX,,,,,,
+CSC_Sales_Moves_VXI_PHI,Sales & Service Moves Residential,BRSPD_Acquisition_InQueue,  Inqueue Treatment 3,,,
+CSC_Sales_Moves_VXI_GU,Sales & Service Moves Spanish Residential,BRSPD_Acquisition_InQueue,  Inqueue Treatment 3,,,
+CSC_Sales_Moves_RUI_MX,,,,,,
+CSC_CC_Sales_Winback_VXI_PHI,Sales Prospect Winback Residential,Winback_InQueue,Inqueue Treatment 4,,,
+CSC_CC_Sales_Winback_RUI_MX,,,,,,

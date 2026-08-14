@@ -1,0 +1,72 @@
+Legacy Queue,Corresponding Queue Names,Skills
+BRSPD_1,Care Fiber Residential,"ABP Fiber Care1, ABP Fiber Care2"
+,Care Fiber Residential Spanish,"ABP Fiber Care Spanish1,ABP Fiber Care Spanish2"
+,Care Fiber CPM Residential,"CPM Fiber Care1, CPM Fiber Care2"
+,Care Copper Residential,"ABP Copper Care1, ABP Copper Care2"
+,,
+BRSPD_2a,Sales & Service SO Fiber Sales Spanish,"SO Fiber Sales Spanish1, SO Fiber Sales Spanish2"
+,Sales & Service Fiber Eligible Residential Spanish,"Fiber Fix Referral Spanish1, Fiber Fix Referral Spanish2"
+,4G Care Residential,"4G Care1, 4G Care2"
+,Sales & Service Fiber Referral Residential,"Fiber Fix Transfer1,Fiber Fix Transfer2"
+,,
+BRSPD_2b,Saves Fiber Residential,"Saves Fiber1, Saves Fiber2"
+,Saves Fiber Residential Spanish,"Saves Fiber Spanish1,Saves Fiber Spanish2"
+,Saves Fiber PremPath Residential,"Saves PremPath1, Saves PremPath2"
+,,
+COR_BFIBER,COR Pending Order Cancel Fiber Residential,"COR PO Fiber Cancel1,COR PO Fiber Cancel2"
+,COR Pending Order Fiber Residential,"COR PO Fiber1,COR PO Fiber2"
+,,
+COR_PO,COR Pending Order Cancel Copper Residential,"COR PO Copper Cancel1, COR PO Copper Cancel2"
+,COR Pending Order Copper Residential,"COR PO Copper1, COR PO Copper2"
+,,
+MM_ACQ,4G Care Residential,"4G Care1, 4G Care2"
+,Care SO Fiber,"SO Fiber Care1, SO Fiber Care2"
+,Care Total Home Support Residential,"Total Home1, Total Home2"
+,Sales & Service Copper Upgrade Residential,"SO Copper Sales1,SO Copper Sales2"
+,Sales & Service Fiber Eligible Repair Residential,"Fiber Eligible Repair Data1,Fiber Eligible Repair Data2"
+,Sales & Service Fiber Eligible Residential,"Fiber Eligible Care1,Fiber Eligible Care2"
+,Sales & Service Fiber Eligible Residential Spanish,"Fiber Fix Referral Spanish1, Fiber Fix Referral Spanish2"
+,Sales & Service Fiber Referral Residential,"Fiber Fix Transfer1,Fiber Fix Transfer2"
+,Sales & Service Marketing Residential,"MKTG Migrator1,MKTG Migrator2"
+,Sales & Service Moves Residential,"Sales Move1, Sales Move2"
+,Sales Prospect Marketing Residential,"Prospect MKTG1, Prospect MKTG2"
+,Sales Prospect New Service Residential,"Prospect1, Prospect2"
+,Sales Prospect New Service Residential Spanish,"Prospect Spanish1, Prospect Spanish2"
+,Sales Prospect Winback Marketing Residential,"Winback MKTG1, Winback MKTG2"
+,Sales Prospect Winback Residential,"Winback Organic1, Winback Organic2"
+,,
+MM_ENS_1,4G Care Residential,"4G Care1, 4G Care2"
+,4G Care Residential Spanish,4G Care Spanish
+,Care Copper Residential,"ABP Copper Care1, ABP Copper Care2"
+,Care Copper Residential Spanish,"ABP Copper Care Spanish1,ABP Copper Care Spanish2"
+,Care No Play Residential,"NoPlay Care1, NoPlay Care2"
+,Care SO Fiber,"SO Fiber Care1, SO Fiber Care2"
+,Care Total Home Support Residential,"Total Home1, Total Home2"
+,Sales & Service Marketing Residential,
+,Sales Prospect Marketing Residential,
+,Sales Prospect New Service Residential,
+,Sales Prospect Winback Residential,
+,,
+MM_ENS_2a,Care Copper Residential,"ABP Copper Care1, ABP Copper Care2"
+,Care Copper Residential Spanish,
+,Care No Play Residential,
+,Care SO Fiber,
+,Care Total Home Support Residential,
+,Sales & Service Copper Upgrade Residential,"SO Copper Sales1,SO Copper Sales2"
+,Sales & Service Fiber Eligible Residential,"Fiber Eligible Care1,Fiber Eligible Care2"
+,Sales & Service Marketing Residential,
+,Sales & Service SO Copper Sales Spanish,"SO Copper Sales Spanish1, SO Copper Sales Spanish2"
+,Sales Prospect Marketing Residential,
+,Sales Prospect New Service Residential,
+,Sales Prospect Winback Residential,
+,,
+,,
+MM_ENS_2b,Saves Copper Residential,"Saves Copper1, Saves Copper2"
+,Saves Copper Spanish,"Saves Copper Spanish1, Saves Copper Spanish2"
+,,
+,,
+MM_ACQ_Spanish,Sales Prospect New Service Residential Spanish,"Prospect Spanish1, Prospect Spanish2"
+,Sales & Service Moves Spanish Residential,"Sales Move Spanish1, Sales Move Spanish2"
+,Sales Prospect New Service Residential Spanish,"Prospect Spanish1, Prospect Spanish2"
+,Sales & Service SO Copper Sales Spanish,"SO Copper Sales Spanish1, SO Copper Sales Spanish2"
+,Sales Prospect Winback Marketing Residential,"Winback MKTG1, Winback MKTG2"

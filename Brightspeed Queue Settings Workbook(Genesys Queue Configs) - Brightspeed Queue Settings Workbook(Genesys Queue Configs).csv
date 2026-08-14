@@ -1,0 +1,1745 @@
+Queue,Division,After Call Work,After Call Work Timeout/CCaaS Wrap-up Time,Enable Manual Assignment,Auto answer for all channels,Last Agent Routing (LAR) - Digital Conversations,Scoring Method,Routing Method,Time Interval,Skills to remove on Exit,Timeout routing Method,Evaluation Method,Members,Wrap-up codes / CCaaS Disposition Codes,CCaaS Disposition List,Service Level,Service Level target(seconds),Calling party Name,Calling Party Number,Auto answer,Audio Duration,"Alerting Timeout(Seconds)
+CCaaS - Delta Cast Time Out",In queue Flow,Default Script,Whisper Audio,Whisper prompt,Continue Voice Recording during Queue Wait,Voice transcription,Audio Monitoring/CCaaS Call Recording,Hold Audio,Assignee
+SDO_NA_DS_WS_ETHERNET,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On Any Queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,Best Available skills,9,NA,,80%,120,-,-,Off,Off,30,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SDO_NA_NOC_SAS,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On Any Queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,Best Available skills,6,NA,,80%,120,-,-,Off,Off,59,DEV_Miratech_VoiceCPE_Inqueue,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SDO_NA_DSP_DS0,Home,Optional,-,Off,Off,Last Agent On Any Queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,All Skills Matching,4,NA,,80%,120,-,-,Off,Off,60,-,-,Play whisper audio for all agents,-,On,Off,Off,-,Shilpa
+SDO_NA_DP_WHSL_OTH,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On Any Queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,Best Available skills,7,NA,,80%,120,-,-,Off,Off,59,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SDO_NA_DS_WNVL_CDA,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On Any Queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,Best Available skills,6,NA,,80%,120,-,-,Off,Off,59,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SDO_NA_DS_DS3_PROV,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On Any Queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,Best Available skills,4,NA,,80%,120,-,-,Off,Off,59,-,-,Only play whisper audio if agent is configured for auto-answer,-,On,Off,Off,-,Shilpa
+SA_NA_ER_LO_EAST_FED_MAIN,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,"Disregard Skills, Next agent",37,NA,,80%,180,-,-,Off,Off,30,-,-,Play whisper audio for all agents,-,-,-,On,-,Shilpa
+SA_NA_ER_LO_EAST_OPTICAL_MAIN,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,"Disregard Skills, Next agent",36,NA,,80%,180,-,-,Off,Off,30,-,-,Play whisper audio for all agents,-,-,-,On,-,Shilpa
+SA_NA_ER_LO_OFFSHORE_EAST_DS1,Lumen,"Mandatory, Time-boxed",1 minute,On,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,"Disregard Skills, Next agent",52,"CALL_DISCONNECTED (DS1)
+CANNOT_PULL_ACCOUNT (DS1)
+ESCALATION_REQ (DS1)
+MISDIRECTED_CALL (DS1)
+MISSED_TIMER_WRAP_CODE (DS1)
+REMOTE_TESTING_DONE (DS1)
+STATUS_REQUEST (DS1)
+TICKET_CREATED (DS1)
+TRANSFERRED_TO_OWNER (DS1)",Enterprise - DS1,80%,180,-,-,Off,Off,30,-,-,Only play whisper audio if agent is configured for auto-answer,-,-,-,On,-,Shilpa
+SA_NA_ER_LO_EAST_DS1_MAIN,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,"Disregard Skills, Next agent",11,NA,,80%,20,-,-,Off,Off,30,-,-,Play whisper audio for all agents,-,On,Off,Off,-,Shilpa
+SA_NA_ER_LO_BSPD_TKT_STATUS,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,50,"CALL_DISCONNECTED (OPTICAL)
+CANNOT_PULL_ACCOUNT (OPTICAL)
+ESCALATION_REQ (OPTICAL)
+MISDIRECTED_CALL (OPTICAL)
+MISSED_TIMER_WRAP_CODE (OPTICAL)
+REMOTE_TESTING_DONE (OPTICAL)
+STATUS_REQUEST (OPTICAL)
+TICKET_CREATED (OPTICAL)
+TRANSFERRED_TO_OWNER (OPTICAL)",Enterprise - Optical,80%,180,-,-,Off,Off,8,-,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+SDO_NA_DSP_DS0_TEST,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,Best Available skills,4,NA,,80%,120,-,-,Off,Off,59,-,-,Only play whisper audio if agent is configured for auto-answer,-,On,Off,Off,-,Shilpa
+SDO_NA_NOC_TRANSPORT,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,Best Available skills,6,NA,,80%,120,-,-,Off,Off,59,DEV_Miratech_VoiceCPE_Inqueue,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SDO_NA_DS_ETHERNET_SLC,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,Best Available skills,8,NA,,80%,20,-,-,Off,Off,30,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SA_NA_NOC_E911_DB,Home,Optional,-,Off,Off,Last Agent on any Queue,Conversation score,Standard Routing,,,,All Skills Matching,7,NA,,80%,30,-,-,Off,Off,15,SA_NA_NOC_Inqueue,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+SA_NA_NOC_AMA,Home,Optional,-,Off,Off,Last Agent on any Queue,Conversation score,Standard Routing,,,,All Skills Matching,2,NA,,80%,30,-,-,Off,Off,15,-,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+BSPD_VOICE_911_NOC,Lumen,"Mandatory, Time-boxed",2 minutes,Off,Off,Last agent on any queue,Conversation score,Standard Routing,,,,All Skills Matching,28,NA,,80%,20,-,18336927773,Off,Off,15,ADS_PSS_E911_Inqueue,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+VOIP_ENTERPRISE,Lumen,"Mandatory, Time-boxed",1 minute,On,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,"Disregard Skills, Next agent",52,"CALL_DISCONNECTED (VOICE+)
+CANNOT_PULL_ACCOUNT (VOICE+)
+ESCALATION_REQ (VOICE+)
+MISDIRECTED_CALL (VOICE+)
+MISSED_TIMER_WRAP_CODE (VOICE+)
+REMOTE_TESTING_DONE (VOICE+)
+STATUS_REQUEST (VOICE+)
+TICKET_CREATED (VOICE+)
+TRANSFERRED_TO_OWNER (VOICE+)",,80%,180,-,-,Off,Off,30,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+VOIP_Care,Lumen,"Mandatory,Time-boxed no early exit",1 minute,Off,Off,Last Agent on any Queue,Conversation score,Standard Routing,,,,"Disregard Skills, Next agent",71,"CALL_DISCONNECTED (VOICE+)
+CANNOT_PULL_ACCOUNT (VOICE+)
+ESCALATION_REQ (VOICE+)
+MISDIRECTED_CALL (VOICE+)
+MISSED_TIMER_WRAP_CODE (VOICE+)
+REMOTE_TESTING_DONE (VOICE+)
+STATUS_REQUEST (VOICE+)
+TICKET_CREATED (VOICE+)
+TRANSFERRED_TO_OWNER (VOICE+)",,80%,180,Brightspeed,18333691900,Off,Off,30,Default_SatDec_2025_Inqueue,Secure Credit Card - AT&TV_Tokengen,Play whisper audio for all agents,-,Off,On,On,-,Shilpa
+VOIP_MAC,Lumen,"Mandatory, Time-boxed",4 minutes,Off,Off,Last Agent on any Queue,Conversation score,Standard Routing,,,,"Disregard Skills, Next agent",50,NA,,80%,20,Brightspeed,18333691900,Off,Off,30,-,-,Only play whisper audio if agent is configured for auto-answer,Thank you for calling Brightspeed Business,Off,Off,On,-,Shilpa
+BUS_VXI_ENT,Lumen,"Mandatory, Time-boxed no early exit",20 seconds,Off,Off,Last Agent on any Queue,Conversation score,Standard Routing,,,,Best available skills,85,"CS-AG
+CS-BAC Ticket
+CS-Billing-Bill/CSR Copy
+CS-Billing-Inquiry
+CS-Billing-Payment
+CS-BRM Call
+CS-Control Center
+CS-Escalation-Take Over
+CS-Internal Agent
+CS-Order
+Unable to verify and/or wrong number",,80%,180,Brightspeed,18333691900,Off,Off,30,BUS_VXI_ENT__INQueue,Secure Credit Card - AT&TV_Tokengen,Play whisper audio for all agents,-,Off,On,On,-,Shilpa
+BRSPD_EXEC_ESCALATIONS,BRSPD_Repair_Internal,Optional,-,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills Matching,15,NA,,80%,20,Brightspeed Escalation Team,18336927773,Off,Off,8,-,-,Play whisper audio for all agents,-,On,On,Off,-,Shilpa
+CSC_CC_Care1_FDR_PHI,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,Standard routing,,,,Best available skills,247," - Other
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - Declined",,80%,60 secs,-,-,Off,Off,8,MM_ENS_Care_Q,Secure Credit Card- AT & TV 3,Play whisper audio for all agents,Service,Off,Off,On,-,Shilpa
+CSC_CC_Care1_QF_GUY,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,Standard routing,,,,Best available skills,127," - Other
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - Declined",,80%,60 secs,-,-,Off,Off,8 sec,MM_ENS_Care_Q,Secure Credit Card- AT & TV 3,Play whisper audio for all agents,Service,Off,Off,On,-,Shilpa
+CSC_CC_Care1_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,Standard routing,,,,Best available skills,45," - Other
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - Declined",,80%,60 secs,-,-,Off,Off,8 sec,MM_ENS_Care_Q,Secure Credit Card- AT & TV 3,Play whisper audio for all agents,Service,Off,Off,On,-,Shilpa
+CSC_CC_Care1_VXI_GU,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,Standard routing,,,,Best available skills,38," - Other
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - Declined",,80%,60 secs,-,-,Off,Off,8 sec,MM_ENS_Care_Q,Secure Credit Card- AT & TV 3,Play whisper audio for all agents,Service,Off,Off,On,-,Shilpa
+CSC_FC_Sales_Customer_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standard Routing,,,,Best available skills,125,"4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+Escalation Transfer
+Existing Copper - FNA
+Existing Fiber
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - DROPPED CALL
+New Copper - SOLD
+New Fiber - SOLD
+OOT
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - DROPPED CALL
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business",,80%,20 secs,-,-,Off,Off,8 Sec,BRSPD_Acquisition_Inqueue_SalesCustomer,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_FC_SALES_CUSTOMER_VXI_GU,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,Best Available skills,7,"4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+Escalation Transfer
+Existing Copper - FNA
+Existing Fiber
+Fiber Voice - DECLINED
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - DROPPED CALL
+New Copper - SOLD
+New Fiber - SOLD
+OOT
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - DROPPED CALL
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account",,80%,60 secs,-,-,Off,Off,8 sec,BRSPD_Acquisition_Inqueue_SalesCustomer,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_FC_SALES_CUSTOMER_RUI_MX,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,Best Available skills,30,"4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+Escalation Transfer
+Existing Copper - FNA
+Existing Fiber
+Fiber Voice - DECLINED
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - DROPPED CALL
+New Copper - SOLD
+New Fiber - SOLD
+OOT
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - DROPPED CALL
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account",,80%,60 secs,-,-,Off,Off,8 sec,BRSPD_Acquisition_Inqueue_SalesCustomer,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_CC_Sales_Customer_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standard Routing,,,,Best Available skills,122,"4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+Escalation Transfer
+Existing Copper - FNA
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - DROPPED CALL
+New Copper - SOLD
+New Fiber - SOLD
+OOT
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - DROPPED CALL
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD",,80%,20 secs,-,-,Off,Off,8 Sec,BRSPD_Acquisition_Inqueue_SalesCustomer,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_CC_Sales_Customer_VXI_GU,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standard Routing,,,,Best Available skills,7,"4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+Escalation Transfer
+Existing Copper - FNA
+Existing Fiber
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - SOLD
+OOT
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - DROPPED CALL
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD",,80%,60 secs,-,-,Off,Off,8 Sec,BRSPD_Acquisition_Inqueue_SalesCustomer,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_CC_SALES_CUSTOMER_RUI_MX,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,Best Available skills,28,"4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+Escalation Transfer
+Existing Copper - FNA
+Existing Fiber
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - SOLD
+OOT
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - DROPPED CALL
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Speed Upgrade Decline
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD
+VAS Decline",,80%,60 secs,-,-,Off,Off,8 Sec,BRSPD_Acquisition_Inqueue_SalesCustomer,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_FC_Saves_VXI_GU,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,"
+Standard Routing",,,,Best available skills,66,"CANCEL DSL
+CANCEL FIBER
+Dropped
+Misdirect
+Move Order
+SAVE DSL
+SAVE FIBER
+Speed Upgrade Decline
+VAS Decline",,80%,60 secs,-,-,Off,Off,8 sec,BRSPD_Care_Q,ServiceNow_Popup,Play whisper audio for all agents,Save,Off,Off,On,-,Shilpa
+CSC_CC_Sales_VXI_GUA_Span,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent On Any Queue,Conversation score,"
+Standard Routing",,,,Best available skills,66,"4G - DECLINE
+4G - SOLD
+4G - DROPPED CALL
+4G Referral – Ineligible
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+Escalation Transfer
+Existing Copper - FNA
+Existing Fiber
+Fiber Sale
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Ineligible - Invalid referral
+Ineligible - No Fiber Banner
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - DECLINED
+New Fiber - SOLD
+OOT
+Out of Territory
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD
+",,80%,60 secs,-,-,Off,Off,8 Sec,BRSPD_Acquisition_Inqueue_Spanish_Prospect_ACQ,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_SALES_RUI_MX_SPAN,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent On Any Queue,Conversation score,"
+Standard Routing",,,,Best available skills,46,"4G - DECLINE
+4G - SOLD
+4G - DROPPED CALL
+4G Referral – Ineligible
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+Escalation Transfer
+Existing Copper - FNA
+Existing Fiber
+Fiber Sale
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Ineligible - Invalid referral
+Ineligible - No Fiber Banner
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - DECLINED
+New Fiber - SOLD
+OOT
+Out of Territory
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD
+",,80%,60 secs,-,-,Off,Off,8 Sec,BRSPD_Acquisition_Inqueue_Spanish_Prospect_ACQ,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_FC_CARE2_VXI_GU,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,"
+Standard Routing",,,,Best available skills,38," Other
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED
+Ghost Call
+Ineligible - Fiber Tagged, Not Eligible in Boss
+Ineligible – Already has Fiber
+Ineligible – Pending Fiber Order
+Test Call",,80%,60 secs,-,-,Off,Off,8 sec,BRSPD_2a_Brspd_Care_ACQ,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_FC_SALES_CUSTOMER_RUI_MX_SPAN,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,"
+Standard Routing",,,,Best available skills,28," - Other
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED
+Ghost Call
+Ineligible - Fiber Tagged, Not Eligible in Boss
+Ineligible – Already has Fiber
+Ineligible – Pending Fiber Order
+Test Call",,80%,60 secs,-,-,Off,Off,8 sec,BRSPD_2a_Brspd_Care_Q,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+COR_Cop_QF_GUY,CenturyLink,Optional,-,On,Off,Last Agent On Any Queue,Conversation score,"
+Standard Routing",,,,Best available skills,82,-,,80%,60 secs,-,-,Off,Off,8 sec,COR_ENS_PO,Secure Credit Card- AT & TV 3,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+COR_Cop_QF_COD,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,"
+Standard Routing",,,,Best available skills,1,-,,80%,60 secs,-,-,Off,Off,8 sec,COR_ENS_PO,Secure Credit Card- AT & TV 3,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+COR_COP_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,"
+Standard Routing",,,,Best available skills,1,-,,80%,60 secs,-,-,Off,Off,8 sec,COR_ENS_PO,Secure Credit Card- AT & TV 3,Play whisper audio for all agents,-,On,Off,Off,-,Shilpa
+CSC_FC_care1_FDR_PHI,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,Bullseye Routing,30 seconds,"MM_CPM_Care_BRSPD1, MM_ABP_BRSPD1, MM_SO2a_BRSPD1",,Best available skills,230," - Other
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED
+Speed Upgrade Decline
+VAS Decline",,80%,60 secs,-,-,Off,Off,8 sec,BRSPD_Care_Q,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_FC_CARE1_QF_GUY,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Conversation Queue,Conversation score,Bullseye Routing,30 seconds,"MM_CPM_Care_BRSPD1, MM_ABP_BRSPD1, MM_SO2a_BRSPD1",,Best available skills,123," - Other
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED
+Speed Upgrade Decline
+VAS Decline",,80%,60 secs,-,-,Off,Off,8 sec,BRSPD_Care_Q,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_FC_CARE1_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,Bullseye Routing,30 seconds,"MM_CPM_Care_BRSPD1, MM_ABP_BRSPD1, MM_SO2a_BRSPD1",,Best available skills,44," - Other
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED
+Speed Upgrade Decline
+VAS Decline",,80%,60 secs,-,-,Off,Off,30 sec,BRSPD_Care_Q,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_FC_CARE1_VXI_GU,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,Bullseye Routing,"1. 2 seconds
+2. 28 seconds","1. BF_eSpan_1, BF_eSPan
+ 2. MM_CPM_Care_BRSPD1, MM_ABP_BRSPD1, MM_SO2a_BRSPD1",,Best available skills,39," - Other
+Dropped
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED
+Speed Upgrade Decline
+VAS Decline",,80%,60 secs,-,-,Off,Off,30 sec,BRSPD_Care_Q,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_CC_SALES_PROSPECT_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",30 sec,On,Off,Last Agent On Any Queue,Conversation score,Standard Routing,,,,Best available skills,129," - Other
+4G - DECLINE
+4G - SOLD
+4G - DROPPED CALL
+4G Referral – Ineligible
+Dropped
+DSL Decline
+DSL Sale
+Escalation Transfer
+Existing Copper - FNA
+Existing Fiber
+Fiber Sale
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - DECLINED
+New Fiber - SOLD
+OOT
+Out of Territory
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - DROPPED CALL
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Seamless Migration -DROPPED CALL
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD
+",,80%,60 secs,Brightspeed,18336927773,Off,Off,30 sec,BRSPD_Acquisition_Inqueue_Prospect,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_CC_SALES_PROSPECT_RUI_MX,CenturyLink,"Mandatory, Time-boxed",30 sec,Off,Off,Last Agent On Any Queue,Conversation score,Standard Routing,,,,Best available skills,52," - Other
+4G - DECLINE
+4G - SOLD
+4G - DROPPED CALL
+4G Referral – Ineligible
+Dropped
+DSL Decline
+DSL Sale
+Escalation Transfer
+Existing Copper - FNA
+Existing Fiber
+Fiber Sale
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - DECLINED
+New Fiber - SOLD
+OOT
+Out of Territory
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - DROPPED CALL
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Seamless Migration -DROPPED CALL
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD
+",,80%,60 secs,Brightspeed,18336927773,Off,Off,30 sec,BRSPD_Acquisition_Inqueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_FC_SAVES_FDR_PHI,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,Standard Routing,,,,Best available skills,29,"CANCEL DSL
+CANCEL FIBER
+Dropped
+Misdirect
+Move Order
+SAVE DSL
+SAVE FIBER
+Speed Upgrade Decline
+VAS Decline",,80%,60 secs,-,-,Off,Off,8 sec,BRSPD_Care_Q,ServiceNow_Popup,Play whisper audio for all agents,Save,Off,Off,Off,-,Shilpa
+CSC_FC_SAVES_QF_GUY,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,Standard Routing,,,,Best available skills,0,"Disconnect
+Misdirect
+Save",,80%,60 secs,-,-,Off,Off,8 sec,BRSPD_Care_Q,ServiceNow_Popup,Play whisper audio for all agents,Save,Off,Off,Off,-,Shilpa
+CSC_FC_SAVES_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,Standard Routing,,,,Best available skills,21,"CANCEL DSL
+CANCEL FIBER
+Dropped
+Misdirect
+Move Order
+SAVE DSL
+SAVE FIBER
+Speed Upgrade Decline
+VAS Decline",,80%,60 secs,-,-,Off,Off,8 sec,BRSPD_Care_Q,ServiceNow_Popup,Play whisper audio for all agents,Save,Off,Off,On,-,Shilpa
+COR_Fib_QF_GUY,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,Standard Routing,,,,All Skills matching,62,-,,80%,20 secs,-,-,Off,Off,8 sec,COR_BFiber_Inqueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+COR_FIB_QF_COD,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,Bullseye Routing,5 seconds,"MM_ELQ_BRSPD1, MM_ELQ_BRSPD2, COR_PO_Cancel, COR_PO_Cancel_tech, MM_eELQ_Only2",,Best available skills,0,-,,80%,20 secs,-,-,Off,Off,8 sec,COR_BFiber_Inqueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+COR_FIB_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation score,Standard Routing,,,,Best available skills,57,-,,80%,60 secs,-,-,Off,Off,8 sec,COR_BFiber_Inqueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_CC_SAVES_FDR_PHI,CenturyLink,"Mandatory, Time-boxed",-,On,Off,Last Agent On Any Queue,Conversation Score,Standard routing,,,-,Best available skills,42,"Disconnect
+Dropped
+Misdirect
+Save",,80%,60,,,Off,Off,8,MM_ENS_Care_Q,Secure Credit Card- AT & TV 3,Play whisper audio for all agents,MM_Save,ON,OFF,OFF,,Abinaya
+CSC_CC_SAVES_QF_GUY,Century Link,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent on any queue,Conversation scorre,Standard Routing,,,,Best Available Skills,1,"Disconnect
+Misdirect
+Save",,80%,60 sec,-,-,Off,Off,8,MM_ENS_Care_Q,Secure Credit Card - AT&TV3,Play whisper audio for all agents,Save,On,Off,Off,-,Abinaya
+CSC_CC_SAVES_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,35,"CANCEL DSL
+CANCEL FIBER
+Dropped
+Misdirect
+Move Order
+SAVE DSL
+SAVE FIBER
+",,80%,60 sec,,,Off,Off,8,MM_ENS_Care_Q,Secure Credit Card - AT&TV3,Play whisper audio for all agents,Save,Off,Off,On,-,Harsha
+CSC_CC_SAVES_VXI_GU,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,103,"CANCEL DSL
+CANCEL FIBER
+Dropped
+Misdirect
+Move Order
+SAVE DSL
+SAVE FIBER
+",,80%,60 sec,,,Off,Off,8,MM_ENS_Care_Q,Secure Credit Card - AT&TV3,Play whisper audio for all agents,Save,Off,Off,On,-,Harsha
+CSC_CC_CARE2_FDR_PHI,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,0,"  - Other
+    DSL Cancel
+                                                                                                                                                                                                                                                                DSL Decline
+                                                                                                                                                                                                                                                                DSL Sale
+                                                                                                                                                                                                                                                                DSL Save
+                                                                                                                                                                                                                                                                Escalation Transfer
+                                                                                                                                                                                                                                                                Fiber Cancel
+                                                                                                                                                                                                                                                                Fiber Sale
+                                                                                                                                                                                                                                                                Fiber Save
+                                                                                                                                                                                                                                                                Fiber Voice - DECLINED",,80%,60 sec,,,Off,Off,8,MM_ENS_Care_Q,Secure Credit Card - AT&TV3,Play whisper audio for all agents,Solutions,Off,Off,On,-,Harsha
+CSC_CC_CARE2_QF_GUY,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,0,"4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+Escalation Transfer
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - SOLD
+OOT
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Test Call",,80%,60 sec,,,Off,Off,8,MM_ENS_Care_Q,Secure Credit Card - AT&TV3,Play whisper audio for all agents,Solutions,Off,Off,On,-,Harsha
+CSC_CC_CARE2_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,69," - Other
+                                                                                                                                                                                                                                                                Dropped
+                                                                                                                                                                                                                                                                DSL Cancel
+                                                                                                                                                                                                                                                                DSL Decline
+                                                                                                                                                                                                                                                                DSL Sale
+                                                                                                                                                                                                                                                                DSL Save
+                                                                                                                                                                                                                                                                Escalation Transfer
+                                                                                                                                                                                                                                                                Fiber Cancel
+                                                                                                                                                                                                                                                                Fiber Sale
+                                                                                                                                                                                                                                                                Fiber Save
+                                                                                                                                                                                                                                                                Fiber Voice - DECLINED
+                                                                                                                                                                                                                                                                Ghost Call
+                                                                                                                                                                                                                                                                Test Call",,80%,60 sec,,,Off,Off,8,MM_ENS_Care_Q,Secure Credit Card - AT&TV3,Play whisper audio for all agents,Solutions,Off,Off,On,-,Harsha
+CSC_CC_CARE2_VXI_GU,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,38," - Other
+                                                                                                                                                                                                                                                                Dropped
+                                                                                                                                                                                                                                                                DSL Cancel
+                                                                                                                                                                                                                                                                DSL Decline
+                                                                                                                                                                                                                                                                DSL Sale
+                                                                                                                                                                                                                                                                DSL Save
+                                                                                                                                                                                                                                                                Escalation Transfer
+                                                                                                                                                                                                                                                                Fiber Cancel
+                                                                                                                                                                                                                                                                Fiber Sale
+                                                                                                                                                                                                                                                                Fiber Save
+                                                                                                                                                                                                                                                                Fiber Voice - DECLINED
+                                                                                                                                                                                                                                                                Ghost Call
+                                                                                                                                                                                                                                                                Test Call",,80%,60 sec,,,Off,Off,8,MM_ENS_Care_Q,Secure Credit Card - AT&TV3,Play whisper audio for all agents,Solutions,Off,Off,On,-,Harsha
+CSC_CC_SALES_CUSTOMER_RUI_MX_SPAN,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,25," - Other
+                                                                                                                                                                                                                                                                Dropped
+                                                                                                                                                                                                                                                                DSL Cancel
+                                                                                                                                                                                                                                                                DSL Decline
+                                                                                                                                                                                                                                                                DSL Sale
+                                                                                                                                                                                                                                                                DSL Save
+                                                                                                                                                                                                                                                                Escalation Transfer
+                                                                                                                                                                                                                                                                Fiber Cancel
+                                                                                                                                                                                                                                                                Fiber Sale
+                                                                                                                                                                                                                                                                Fiber Save
+                                                                                                                                                                                                                                                                Fiber Voice - DECLINED
+                                                                                                                                                                                                                                                                Ghost Call
+                                                                                                                                                                                                                                                                Speed Upgrade Decline
+                                                                                                                                                                                                                                                                Test Call
+                                                                                                                                                                                                                                                                VAS Decline",,80%,60 sec,,,Off,Off,8,MM_ENS_Care_ACQ,Secure Credit Card - AT&TV3,Play whisper audio for all agents,Solutions,Off,Off,On,-,Harsha
+CSC_CC_SALES_WINBACK_MKTG_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,130,"- Other
+4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+DSL Decline
+DSL Sale
+Escalation Transfer
+Existing Copper - FNA
+Fiber Sale
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - DECLINED
+New Fiber - SOLD
+OOT
+Out of Territory
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD",,80%,60 sec,Brightspeed,18336927773,Off,Off,30,Winback_InQueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+CSC_CC_SALES_WINBACK_MKTG_RUI_MX,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,43,"- Other
+4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+DSL Decline
+DSL Sale
+Escalation Transfer
+Existing Copper - FNA
+Fiber Sale
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - DECLINED
+New Fiber - SOLD
+OOT
+Out of Territory
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD",,80%,60 sec,Brightspeed,18336927773,Off,Off,30,Winback_InQueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+CSC_SALES_MOVES_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent on any queue,Conversation Score,Bullseye Routing,55 seconds,"Sales_Move_Spanish_OVF
+Sales_Move_OVF
+Sales_Move_Spanish
+Sales_Move",,Best Available Skills,123,"4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+Escalation Transfer
+Existing Copper - FNA
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - DROPPED CALL
+New Copper - SOLD
+New Fiber - SOLD
+OOT
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - DROPPED CALL
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD",,80%,20 sec,,,Off,Off,8,BRSPD_Acquisition_InQueue,-,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+CSC_SALES_MOVES_VXI_GU,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent on any queue,Conversation Score,Bullseye Routing,55 seconds,"Sales_Move_Spanish_OVF
+Sales_Move_OVF
+Sales_Move_Spanish
+Sales_Move",,Best Available Skills,38,"4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+Escalation Transfer
+Existing Copper - FNA
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - DROPPED CALL
+New Copper - SOLD
+New Fiber - SOLD
+OOT
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - DROPPED CALL
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD",,80%,60 sec,,,Off,Off,8,BRSPD_Acquisition_InQueue,-,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+CSC_SALES_MOVES_RUI_MX,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent on any queue,Conversation Score,Bullseye Routing,55 seconds,"Sales_Move_Spanish_OVF
+Sales_Move_OVF
+Sales_Move_Spanish
+Sales_Move",,Best Available Skills,28,"4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+Escalation Transfer
+Existing Copper - FNA
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - DROPPED CALL
+New Copper - SOLD
+New Fiber - SOLD
+OOT
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - DROPPED CALL
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD",,80%,60 sec,,,Off,Off,8,BRSPD_Acquisition_InQueue,-,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+CSC_CC_SALES_WINBACK_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",30 seconds,On,Off,Last Agent on any queue,Conversation Score,Bullseye Routing,5 seconds,-,,All Skills matching,129,"- Other
+4G - DECLINE
+4G - SOLD
+4G DROPPED CALL
+4G Referral – Ineligible
+Dropped
+DSL Decline
+DSL Sale
+Escalation Transfer
+Existing Copper - FNA
+Existing Fiber
+Fiber Sale
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - DECLINED
+New Fiber - DROPPED CHAT
+New Fiber - SOLD
+OOT
+Out of Territory
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD",,80%,60 sec,Brightspeed,18336927773,Off,Off,30,Winback_InQueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+CSC_CC_SALES_WINBACK_RUI_MX,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,44,"- Other
+4G - DECLINE
+4G - SOLD
+4G DROPPED CALL
+4G Referral – Ineligible
+Dropped
+DSL Decline
+DSL Sale
+Escalation Transfer
+Existing Copper - FNA
+Existing Fiber
+Fiber Sale
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - DECLINED
+New Fiber - DROPPED CHAT
+New Fiber - SOLD
+OOT
+Out of Territory
+Pending Order Transfer
+Promo Migration - DECLINED
+Promo Migration - SOLD
+Repair Transfer
+Saves Transfer
+Seamless Migration - DECLINED
+Seamless Migration - SOLD
+Small Business
+Suspended Account
+Test Call
+VAS - DECLINED
+VAS - SOLD",,80%,60 sec,Brightspeed,18336927773,Off,Off,30,Winback_InQueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+MM_ACQ,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,0," - Other
+                                                                                                                                                                                                                                                                DSL Decline
+                                                                                                                                                                                                                                                                DSL Sale
+                                                                                                                                                                                                                                                                Escalation Transfer
+                                                                                                                                                                                                                                                                Fiber Sale
+                                                                                                                                                                                                                                                                Fiber Voice - DECLINED
+                                                                                                                                                                                                                                                                Out of Territory",,80%,60 sec,Brightspeed,18336927773,Off,Off,30,Care_InQueue_For_Dynamic_Routing,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+TS_F_CD_ESC_VXI,CTL_Repair_Vendor,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,39,-,,80%,60 sec,,,Off,Off,8,Winback_InQueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+TS_NF_CD_ESC_VXI,CTL_Repair_Vendor,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,45,-,,80%,60 sec,,,Off,Off,8,Winback_InQueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+TS_F_CD_ESC_FDR_PHI,CTL_Repair_Vendor,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,All Skills matching,28,-,,80%,60 sec,Brightspeed,-,Off,Off,8,Escalation_Emergency_Closed_Message,-,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+TS_NF_CD_ESC_FDR_PHI,CTL_Repair_Vendor,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent on any queue,Conversation Score,Standard Routing,,,,All Skills matching,32,-,,80%,60 sec,Brightspeed,-,Off,Off,8,Escalation_Emergency_Closed_Message,-,Play whisper audio for all agents,-,Off,Off,On,-,Harsha
+TS_NF_BD_ESC_FDR_PHI,CTL_Repair_Vendor,"Mandatory,Time-boxed",10 seconds,On,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,0,-,,80%,60,Brightspeed,,Off,Off,8 seconds,Escalation_Emergency_Closed_Message,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+CSC_CC_CARE_ESC_VXI,CenturyLink,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,23,"2nd Level Escalation
+Call Back Required
+Repeat Escalation
+Resolved
+Saved Escalation Disc
+Unresolved",,80%,60,,,Off,Off,8,VXI_Escalation_Care_Inqueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,KArim
+CSC_FC_CARE_ESC_VXI,CenturyLink,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,22,"2nd Level Escalation
+Call Back Required
+Repeat Escalation
+Resolved
+Saved Escalation Disc
+Unresolved",,80%,60,,,Off,Off,8,VXI_Escalation_Care_Inqueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,,Off,Off,On,,KArim
+CSC_CC_CARE_ESC_FDR,CenturyLink,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,30,"2nd Level Escalation
+Call Back Required
+Repeat Escalation
+Resolved
+Saved Escalation Disc
+Unresolved",,80%,60,,,Off,Off,8,VXI_Escalation_Care_Inqueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,,Off,Off,On,,KArim
+CSC_FC_CARE_ESC_FDR,CenturyLink,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,29,"2nd Level Escalation
+Call Back Required
+Repeat Escalation
+Resolved
+Saved Escalation Disc
+Unresolved",,80%,60,,,Off,Off,8,VXI_Escalation_Care_Inqueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,,Off,Off,On,,KArim
+TS_F_BD_FIBER_FDR_PHI,BRSPD_Repair_vendor,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,25,-,,80%,60,Brightspeed,18336927773,Off,Off,8,RPR_Generic_Vendor_Q,-,Play whisper audio for all agents,,Off,Off,On,,KArim
+CAG_ISSUES_VM,Lumen,"Mandatory, Time-boxed",5 Seconds,Off,Off,Last Agent On Any Queue,Conversation Score,Preferred Agent Routing,10 Seconds,,Standard Routing,All Skills matching,0,-,,80%,120,Brightspeed,18442289436,Off,Off,8,-,-,Play whisper audio for all agents,,On,Off,Off,,KArim
+CSC_FC_CARE2_FDR_PHI,CenturyLink,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,Best Available Skills,0,"Other
+DSL Cancel
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED
+Ineligible - Fiber Tagged, Not Eligible in Boss
+Ineligible – Already has Fiber
+Ineligible – Pending Fiber Order",,80%,60,,,Off,Off,8,BRSPD_2a_Brspd_Care_Q,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,,Off,Off,On,,KArim
+CSC_FC_CARE2_QF_GUY,CenturyLink,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,Best Available Skills,0,"4G Referral – Ineligible
+Dropped
+Escalation Transfer
+Fiber Voice - DECLINED
+Fiber Voice - SOLD
+Ghost Call
+Move Order
+New Copper - DECLINED
+New Copper - SOLD
+New Fiber - SOLD
+OOT
+Promo Migration - SOLD
+Repair Transfer
+Seamless Migration - SOLD
+Small Business
+Test Call",,80%,60,,,Off,Off,8,BRSPD_2a_Brspd_Care_Q,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,,Off,Off,On,,KArim
+CSC_FC_CARE2_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent On Any Queue,Conversation Score,Bullseye Routing,5 Seconds,Fiber_Fix_Xfr,,Best Available Skills,68,"Other
+Dropped
+DSL Cancel
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED
+Ghost Cal
+Ineligible - Fiber Tagged, Not Eligible in Boss
+Ineligible – Already has Fiber
+Ineligible – Pending Fiber Order
+Test Call",,80%,60,,,Off,Off,8,BRSPD_2a_Brspd_Care_Q,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,,Off,Off,On,,KArim
+CSC_CC_SALES_VXI_PHI,CenturyLink,"Mandatory, Time-boxed",30 Seconds,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,Best Available Skills,129,"Other
+4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+DSL Decline
+DSL Sale
+Escalation Transfer
+Fiber Sale
+Fiber Voice - DECLINED
+Ghost Call
+Out of Territory
+Test Call",,80%,60,Brightspeed,18336927773,Off,Off,8,BRSPD_Acquisition_InQueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,,Off,Off,On,,KArim
+CSC_CC_SALES_VXI_GUA,CenturyLink,"Mandatory, Time-boxed",30 Seconds,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,Best Available Skills,0,"Other
+4G - DECLINE
+4G - SOLD
+4G Referral – Ineligible
+Dropped
+DSL Decline
+DSL Sale
+Escalation Transfer
+Fiber Sale
+Fiber Voice - DECLINED
+Ghost Call
+Out of Territory
+Pending Order Transfer
+Test Call",,80%,60,Brightspeed,18336927773,Off,Off,30,BRSPD_Acquisition_InQueue,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,,On,Off,Off,,KArim
+COR_ENS_MDU,CenturyLink,"Mandatory, Time-boxed",30 Seconds,Off,Off,Disabled,Conversation Score,Standard Routing,,,,All Skills matching,36,-,,80%,60,Brightspeed,18002014099,Off,Off,8,COR_0800_1700_QV2,Secure Credit Card -AT&T,Play whisper audio for all agents,,Off,On,On,,KArim
+SDO_NA_CDP_TESTTURNUP,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,"Disregard Skills, Next agent",18,NA,,80%,120,-,-,Off,Off,30,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Abinaya
+COR_FIB_WELCOME1,CenturyLink,"Mandatory, Time-boxed",3 Minutes,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,18,"Cancelled Order
+Confirmed Appointment
+Other
+Rescheduled Appointment",,80%,60,Brightspeed,18336927773,Off,Off,8,-,-,Only play whisper audio if agent is configured for auto-answer,,Off,On,On,,KArim
+COR_ENS_SB_WEBHD,CenturyLink,"Mandatory, Time-boxed",30 Seconds,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,0,-,,70%,60,Brightspeed,18007866272,Off,Off,8,COR_0700_1700_Q,Secure Credit Card -AT&T,Only play whisper audio if agent is configured for auto-answer,,,,,,KArim
+SBG_ENS_UNIV,CenturyLink,"Mandatory, Time-boxed",10 Seconds,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,164,"Other
+Dropped
+DSL Cancel
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED
+",,80%,60,CenturyLink,+1 (833) 692-7773,Off,Off,30,MM_ENS_Care_SBG_UNIV_Q,Secure Credit Card -AT&TV3,Only play whisper audio if agent is configured for auto-answer,,Off,On,On,,KArim
+COR_ENS_SB_WNBK,CenturyLink,"Mandatory, Time-boxed",30 Seconds,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,8,-,,80%,60,Brightspeed,18336927773,Off,Off,8,COR_0700_1700_Q,Secure Credit Card -AT&T,Only play whisper audio if agent is configured for auto-answer,,Off,On,On,,KArim
+PSG_VENDORXFR_WHITE_GLOVE,CenturyLink,"Mandatory, Time-boxed",30 Seconds,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,7,-,,70%,60,Brightspeed,18333692155,Off,Off,8,COR_0800_1800_Q,Secure Credit Card -AT&T,Only play whisper audio if agent is configured for auto-answer,,Off,Off,Off,,KArim
+COR_ENS_ACP_LIFELN,CenturyLink,"Mandatory, Time-boxed",30 Seconds,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,9,-,,80%,60,Brightspeed,18336927773,Off,Off,8,COR_0800_1700_QV2,Secure Credit Card -AT&T,Only play whisper audio if agent is configured for auto-answer,,Off,On,On,,KArim
+COR_ENS_WNBK,CenturyLink,"Mandatory, Time-boxed",30 Seconds,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,8,-,,80%,60,Brightspeed,18333632900,Off,Off,8,COR_0800_1700_QV2,Secure Credit Card -AT&T,Only play whisper audio if agent is configured for auto-answer,,Off,On,On,,KArim
+TS_NF_BD_DEFAULT_FDR_PHI,BRSPD_Repair_Vendor,"Mandatory,Time-boxed",10 seconds,On,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,163,-,,80%,60,Brightspeed,18336927773,Off,Off,8 seconds,RPR_Generic_Vendor_Q,-,Play whisper audio for all agents,Deefault,Off,Off,On,-,Shilpa
+TS_NF_CD_DEFAULT_FDR_PHI,BRSPD_Repair_Vendor,"Mandatory,Time-boxed",10 seconds,On,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,542,-,,80%,60,Brightspeed,18336927773,Off,Off,8 seconds,RPR_Generic_Vendor_Q,-,Play whisper audio for all agents,Deefault,Off,Off,On,-,Shilpa
+BUS_ACQ/BUS_VXI_Acquisition,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Priority Score,Standard Routing,,,,All Skills matching,16,"Other
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED",,80%,60 secs,Brightspeed,+1 (833) 692-7773,Off,Off,30sec,BRSPD_BUS_ACQ_Inqueue,Secure Credit Card- AT & TV 3,Only play whisper audio if agent is configured for auto-answer,,Off,On,On,-,Ramya
+TS_NF_CD_SPAN_VXI_GUAT,BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Priority Score,Standard Routing,,,,All Skills matching,125,-,,80%,60 secs,Brightspeed,+1 (833) 692-7773,Off,Off,8sec,RPR_Generic_Vendor_Q,-,Play whisper audio for all agents,-,Off,Off,On,-,Ramya
+RPR_BIZ_DEFAULT,CTL_Repair_Internal,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation Score,Preferred Agent Routing,5 seconds,,Standard Routing,All Skills matching,0,-,,80%,120 secs,-,+1 (833) 692-7773,Off,Off,8sec,RPR_GENERIC_CBK_Q,-,Play whisper audio for all agents,Default,On,Off,Off,-,Ramya
+RPR_CONSUMER_DEFAULT,CTL_Repair_Internal,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,2,-,,70%,120 secs,-,+1 (833) 692-7773,Off,Off,8sec,RPR_GENERIC_CBK10_Q,-,Play whisper audio for all agents,Default,Off,Off,On,-,Ramya
+BRSPD_RAS,BRSPD_Repair_Internal,"Mandatory, Time-boxed",3 min,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,12,-,,80%,120 secs,Brightspeed RAS,18333653421,Off,Off,8sec,DispatchRAS_Inqueue,-,Play whisper audio for all agents,,Off,Off,On,-,Ramya
+BRSPD_2A,CenturyLink,"Mandatory, Time-boxed",10 sec,Off,Off,Last Agent On Any Queue,Conversation Score,Bullseye Routing,5 seconds,"1. TT_HomeSupport1
+TT_HomeSupport2
+4G_LTE_Sales
+4G_LTE_WCD
+MM_SO2a_BRSPD1",-,Best Available skills,0,"Other
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED
+Ineligible - Fiber Tagged, Not Eligible in Boss
+Ineligible – Already has Fiber
+Ineligible – Pending Fiber Order
+
+",,80%,60 secs,-,-,Off,Off,30sec,Care_Inqueue_For_Dynamic_Routing,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Ramya
+SDO_NA_CTX_PROG,Home,"Mandatory, Time-boxed",20 sec,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,5,-,,80%,120 secs,-,-,Off,Off,59 sec,-,-,Play whisper audio for all agents,-,Off,Off,On,-,Ramya
+SDO_NA_WHS_NEAC_CLEC,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On Any Queue,Conversation score,Preferred Agent Routing - 2 seconds,,,Standard Routing,Best available skills,26,"W-LSR Access Line Freeze
+W-LSR Cancel Port
+W-LSR CSR
+W-LSR ESHOP Migration Issue
+W-LSR FOC Update
+W-LSR Mis-routed Call End User
+W-LSR Mis-Routed Call Internal
+W-LSR Miscellaneous
+W-LSR Pending Port Activation
+W-LSR PON Error
+W-LSR PON Past Due
+W-LSR PON Status
+W-LSR Snapback
+W-LSR SOA Corrections
+W-LSR Tier 2 Support",,80%,180 secs,-,18664342555,Off,Off,59 Sec,SDO_WHS_NEAC_CLEC_Inqueue,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+SDO_NA_TRN_E_DMS100,Lumen,"Mandatory, Time-boxed",60 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,Best available skills,9,NA,,80%,120 secs,-,-,Off,Off,59 Sec,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+SDO_NA_TRN_E_5ESS,Lumen,"Mandatory, Time-boxed",60 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,Best available skills,9,NA,,80%,120 secs,-,-,Off,Off,59 Sec,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+SDO_NA_TRN_E_DMS10,Lumen,"Mandatory, Time-boxed",60 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,Best available skills,9,NA,,80%,120 secs,-,-,Off,Off,59 Sec,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+SDO_NA_TRN_E_DCO,Lumen,"Mandatory, Time-boxed",60 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,Best available skills,9,NA,,80%,120 secs,-,-,Off,Off,59 Sec,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+SDO_NA_TRN_E_GTD_5,Lumen,"Mandatory, Time-boxed",60 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,Best available skills,9,NA,,80%,120 secs,-,-,Off,Off,59 Sec,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+SDO_NA_TRN_E_EWSD,Lumen,"Mandatory, Time-boxed",60 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,Best available skills,9,NA,,80%,120 secs,-,-,Off,Off,59 Sec,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+SDO_NA_TRN_E_GEN,Lumen,"Mandatory, Time-boxed",60 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,Best available skills,9,NA,,80%,120 secs,-,-,Off,Off,59 Sec,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+TSC_BOSS_FIBER_PROG,Quantum,"Mandatory, Time-boxed",45 Seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,"Disregard skills, next agent",72,NA,,80%,180 secs,Brightspeed,18336927773,Off,Off,30 Sec,-,-,Play whisper audio for all agents,-,Off,On,On,-,Kshamali
+FIN_OPS_ENT_CUSTFINSVC_BSD_GAM,Lumen,"Mandatory, Time-boxed",60 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,2,NA,,80%,20 secs,Brightspeed,18008936994,Off,Off,30 Sec,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+FIN_OPS_ENT_CUSTFINSVC_BMG_BANKRUPTCY,Lumen,"Mandatory, Time-boxed",60 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,3,NA,,70%,30 secs,Brightspeed,18444659489,Off,Off,30 Sec,FIN_OPS_ENT_CustFinSvc,Secure Credit Card -AT&TV_Tokengen,Only play whisper audio if agent is configured for auto-answer,-,On,Off,Off,-,Kshamali
+FIN_OPS_ENT_CUSTFINSVC_SHV_COMM,Lumen,"Mandatory, Time-boxed",180 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,7,NA,,70%,30 secs,Brightspeed,18884279638,Off,Off,30 Sec,FIN_OPS_ENT_CustFinSvc,Secure Credit Card -AT&TV_Tokengen,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+FIN_OPS_ENT_CUSTFINSVC_WHS_Q_BILLING,Lumen,"Mandatory, Time-boxed",60 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,2,NA,,80%,20 secs,Brightspeed,18003355672,Off,Off,30 Sec,FIN_OPS_ENT_CustFinSvc,Secure Credit Card -AT&TV_Tokengen,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+TS_F_CD_1STPREMPATH90_VXI_PHI,BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,18,NA,,80%,60 secs,Brightspeed,8336927773,Off,Off,8 Sec,-,-,Play whisper audio for all agents,90 day premium path,Off,Off,On,-,Kshamali
+TS_F_CD_FIBER_FDR_PHI,"
+BRSPD_Repair_Vendor","Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,304,NA,,80%,60 secs,Brightspeed,18336927773,Off,Off,8 Sec,-,-,Play whisper audio for all agents,-,Off,Off,On,-,Kshamali
+TS_F_CD_FIBER_VXI_GUAT,BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,109,NA,,80%,60 secs,Brightspeed,18336927773,Off,Off,8 Sec,RPR_GENERIC_Vendor_Q,-,Play whisper audio for all agents,-,Off,Off,On,-,Kshamali
+TS_F_CD_FIBER_VXI_PHI,BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,61,NA,,80%,60 secs,Brightspeed,18336927773,Off,Off,8 Sec,RPR_GENERIC_Vendor_Q,-,Play whisper audio for all agents,-,Off,Off,On,-,Kshamali
+TS_NF_CD_DATA_FDR_PHI,BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,535,NA,,80%,60 secs,Brightspeed,18336927773,Off,Off,8 Sec,RPR_GENERIC_Vendor_Q,-,Play whisper audio for all agents,-,Off,Off,On,-,Kshamali
+TS_NF_CD_DATA_VXI_PHI,BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,208,NA,,80%,60 secs,Brightspeed,18336927773,Off,Off,8 Sec,RPR_GENERIC_Vendor_Q,-,Play whisper audio for all agents,-,Off,Off,On,-,Kshamali
+TS_NF_CD_DATA_VXI_GUAT,BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,139,NA,,80%,60 secs,Brightspeed,18336927773,Off,Off,8 Sec,RPR_GENERIC_Vendor_Q,-,Play whisper audio for all agents,-,Off,Off,On,-,Kshamali
+BRSPD_1,CenturyLink,"Mandatory, Time-boxed",10 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,Best available skills,0,"Other
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED",,80%,60 secs,-,-,Off,Off,30 Sec,Care_Inqueue_For_Dynamic_Routing,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Kshamali
+SMB_SAVE_RETENTION,	SPC_VXI,"Mandatory, Time-boxed",10 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,17," Other
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED",,80%,60 secs,CenturyLink,+1 (833) 692-7773,Off,Off,30 Sec,MM_ENS_Care_SBG_UNIV_Q,Secure Credit Card -AT&TV3,Only play whisper audio if agent is configured for auto-answer,-,Off,On,On,-,Kshamali
+TS_NF_BV_VOICE_FDR_PHI,BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,All skills matching,158,NA,,80%,60 secs,Brightspeed,18336927773,Off,Off,8 Sec,-,-,Play whisper audio for all agents,-,Off,Off,On,-,Kshamali
+SDO_NA_BSD_TN_ACCOACH_TM,Lumen,"Mandatory, Time-boxed",60 seconds,Off,Off,Last Agent On Any Queue,Conversation score,Standerd Routing (Default),,,,Best available skills,6,"Enterprise - Billing Issue
+Enterprise - Mis-Routed Call
+Enterprise - Miscellaneous
+Enterprise - Order Status
+Enterprise - Repair Issue
+Enterprise - Technician Call
+Enterprise - White House
+Enterprise - Winback - Port Issue
+Enterprise - Winback Status
+Enterprise - Winback Trans to Rep",,80%,180 secs,-,18444659487,Off,Off,30 Sec,SDO_BSD_TN_Inqueue,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+SDO_NA_BSD_TN_WINBACK,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Best available skills,11,"Enterprise - Billing Issue
+Enterprise - Mis-Routed Call
+Enterprise - Miscellaneous
+Enterprise - Order Status
+Enterprise - Repair Issue
+Enterprise - Technician Call
+Enterprise - White House
+Enterprise - Winback - Port Issue
+Enterprise - Winback Status
+Enterprise - Winback Trans to Rep",,80%,180 secs,-,18665905420,Off,Off,30 Sec,SDO_TN_WINBACK_Inqueue,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Kshamali
+SDO_NA_BSD_TN_SIMPLE_ORD,Lumen,"Mandatory, Time-boxed",1 min,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,11,"Enterprise - Billing Issue
+Enterprise - Mis-Routed Call
+Enterprise - Miscellaneous
+Enterprise - Order Status
+Enterprise - Repair Issue
+Enterprise - Technician Call
+Enterprise - White House
+Enterprise - Winback - Port Issue
+Enterprise - Winback Status
+Enterprise - Winback Trans to Rep",,80%,180 secs,-,,Off,Off,30sec,SDO_BSD_TN_Inqueeu,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Ramya
+SDO_NA_BSD_TN_COMPLEX,Lumen,"Mandatory, Time-boxed",1 min,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills matching,11,"Enterprise - Billing Issue
+Enterprise - Mis-Routed Call
+Enterprise - Miscellaneous
+Enterprise - Order Status
+Enterprise - Repair Issue
+Enterprise - Technician Call
+Enterprise - White House
+Enterprise - Winback - Port Issue
+Enterprise - Winback Status
+Enterprise - Winback Trans to Rep",,80%,20 sec,-,,Off,Off,30sec,SDO_BSD_TN_Inqueeu,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Ramya
+MM_ENS_1,CenturyLink,"Mandatory, Time-boxed",10 sec,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,Best available skills,-,"Other
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED",,80%,60 secs,-,-,Off,Off,30sec,Care_Inqueue_For_Dynamic_Routing,Secure Credit Card- AT & TV 3,Play whisper audio for all agents,Service,Off,Off,On,-,Ramya
+MM_ENS_2A,CenturyLink,"Mandatory, Time-boxed",10 sec,Off,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,Best available skills,-,"Other
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED",,80%,60 secs,-,-,Off,Off,30sec,Care_Inqueue_For_Dynamic_Routing,Secure Credit Card- AT & TV 3,Play whisper audio for all agents,Solutions,Off,Off,On,-,Ramya
+CSC_COR_TRANSLATION_SPAN,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,,Bullseye Routing,30 min,"Translation_Span1
+Translation_Span2",,All Skills Matching,37,"Other
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED",,80%,60 secs,-,-,Off,Off,30sec,MM_ENS_Care_Q,Secure Credit Card- AT & TV 3,Play whisper audio for all agents,-,Off,Off,On,-,Ramya
+MM_BILINGUAL,CenturyLink,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills Matching,-,-,,80%,60 secs,-,-,Off,Off,30sec,MM_ENS_Care_Q,,Play whisper audio for all agents,-,On,Off,Off,-,Ramya
+SA_NA_ER_ALL_LOCAL_MOD,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,52,"CALL_DISCONNECTED (MOD)
+ESCALATION_REQ (MOD)
+MISDIRECTED_CALL (MOD)
+MISSED_TIMER_WRAP_CODE (MOD)
+STATUS_NO_ESC (MOD)
+TICKET_CREATED (MOD)
+TRANSFERRED_TO_OWNER (MOD)",,80%,120,Lumen MOD_Local,17208885011,Off,Off,30,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Saravana
+SLS_NA_SSC_SALESENABLEMENT,Lumen,"Mandatory, Time-boxed",4 Minute,Off,Off,Last agent on Any Queue,Conversation Score,Standard Routing,,,,Best Available Skills,58,-,,80%,20,Brightspeed,18333691900,Off,Off,30,,-,Only play whisper audio if agent is configured for auto-answer,,Off,Off,On,-,Saravana
+PSG_CASE_MNGMT_QUAL_GUY,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,18,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,18664066954,Off,Off,8,,Qualfon Screenpop,Play Whisper audio for all Agents,,On,Off,Off,,Saravana
+PSG_IB_REWARDS_QUAL_GUY,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,122,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,Rewards_Whisper,On,Off,Off,,Saravana
+PSG_IB_ALT_QUAL_GUY,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,129,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,Alt_Market_Whisper,On,Off,Off,,Saravana
+PSG_ALT_IR_AGENT_QUAL_GUY,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,107,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,Master_Agent_Whisper,On,Off,Off,,Saravana
+PSG_IR_TPV_QUAL_GUY,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,80,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,TVP_Whisper,On,Off,Off,,Saravana
+PSG_COP_DISC_PROJ_QUAL_CDA,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,6,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,Copper_discontinuance_Whisper,On,Off,Off,,Saravana
+PSG_IB_D2D_QUAL_GUY,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,131,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,Door_to_Door_Whisper,On,Off,Off,,Saravana
+COR_FIB_WELCOMEPOSTDD,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,15,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,18665127929,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,White_Glove_Whisper,Off,Off,On,,Saravana
+PSG_SUP_CALL_QUAL_GUY,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,27,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,Supervisor_Whisper,On,Off,Off,,Saravana
+PSG_OB_DIRECTORY_QUAL_GUY,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,7,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,Directory_Whisper,On,Off,Off,,Saravana
+COR_FIB_WELCOME,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,30,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,18665516213,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,Digital_Whisper,Off,Off,On,,Saravana
+PSG_IB_ALT_SPANISH_QUAL_GUY,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,8,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,Spanish_Qualfon_Whisper,On,Off,Off,,Saravana
+PSG_IR_TPV_SPANISH_QUAL_GUY,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,6,"Address Qualification Case
+Audio Issue
+Cancel
+Cancel and Rekey
+Cancelled Buyer’s Remorse
+Cancelled Company Driven
+Cancelled Competitor
+DSL Decline
+DSL Sale
+Fiber Sale
+Fiber Voice - DECLINED
+Misdirected Call
+No Sale Buyer’s Remorse
+No Sale Company Driven
+No Sale Competitor
+No Sale Out of Territory
+No Sale Past Due Balance
+No Sale Payment
+No Sale Speed
+Order Status
+Sale Made
+Save
+System Issue While Ordering
+TPV-Approved
+TPV-Declined",,80,20,,,Off,Off,8,,Qualfon_Screenpop,Play Whisper audio for all Agents,TPV_Spanish_Whisper,On,Off,Off,,Saravana
+REALESTATE-HELPDESK,Century Link,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,,18,,,80,20,,18333653420,Off,Off,8,Generic_Vendor_Q,Qualfon_Screenpop,Play Whisper audio for all Agents,,On,Off,Off,,Saravana
+RPR_CCV_SPAN_ALOR,CTL_Repair_Vendor,"Mandatory, Time-boxed",5 Sec,On,Off,Last agent on Any Queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,All Skills Matching,0,,,80,20,Brightspeed,18336927773,Off,Off,8,,,Only Play Whisper Audio if agent is confifugred of Auto Answer,,On,Off,Off,,Saravana
+RPR_CCD_SPAN_ALOR,CTL_Repair_Vendor,"Mandatory, Time-boxed",5 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,All Skills Matching,0,,,80,20,Brightspeed,18336927773,Off,Off,8,,,Only Play Whisper Audio if agent is confifugred of Auto Answer,,Off,Off,Off,,Saravana
+TS_NF_BV_ADVP_FDR_PHI,BRSPD_Repair_vendor,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,All Skills Matching,144,,,80,60,Brightspeed,18336927773,Off,Off,8,RPR_Generic_Q,,Play Whisper audio for all Agents,,Off,Off,On,,Saravana
+TS_NF_BV_ADVP_VXI_GUAT,BRSPD_Repair_vendor,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,All Skills Matching,26,,,80,60,Brightspeed,18336927773,Off,Off,8,RPR_Generic_Q,,Play Whisper audio for all Agents,,Off,Off,On,,Saravana
+"TS_NF_BV_ADVP_FDR_PHI, TS_NF_BV_ADVP_VXI_GUAT",BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills Matching,144,-,,80%,60 secs,Brightspeed,+1 (833) 692-7773,Off,Off,8sec,RPR_Generic_Q,-,Play whisper audio for all agents,-,Off,Off,On,-,Ramya
+TS_NF_BV_VOICE_VXI_GUAT,BRSPD_Repair_vendor,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,All Skills Matching,26,,,80,60,Brightspeed,18336927773,Off,Off,8,,,Play Whisper audio for all Agents,,Off,Off,On,,Saravana
+TS_NF_BD_DATA_FDR_PHI,BRSPD_Repair_vendor,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,All Skills Matching,163,,,80,60,Brightspeed,18336927773,Off,Off,8,,,Play Whisper audio for all Agents,,Off,Off,On,,Saravana
+TS_NF_BD_DATA_VXI_GUAT,BRSPD_Repair_vendor,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,All Skills Matching,26,,,80,60,Brightspeed,18336927773,Off,Off,8,,,Play Whisper audio for all Agents,,Off,Off,On,,Saravana
+TS_NF_CV_DAMAGE_FDR_PHI,BRSPD_Repair_vendor,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,All Skills Matching,151,,,80,60,Brightspeed,18336927773,Off,Off,8,RPR_Generic_Q,,Play Whisper audio for all Agents,,Off,Off,On,,Saravana
+RPR_EBV_TMC,CTL_Repair_Internal,"Mandatory, Time-boxed",5 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,All Skills Matching,0,,,80,120,Brightspeed,18336927773,Off,Off,8,RPR_Generic_Q,,Play Whisper audio for all Agents,,Off,Off,Off,,Saravana
+RPR_EBV_ADVANCED_PRODUCT,CTL_Repair_Internal,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,All Skills Matching,0,,,80,120,Brightspeed,18336927773,Off,Off,8,RPR_Generic_CBK_Q,,Only Play Whisper Audio if agent is confifugred of Auto Answer,,On,Off,Off,,Saravana
+TS_NF_CV_REG_FDR_PHI,BRSPD_Repair_vendor,"Mandatory, Time-boxed",10 Sec,On,Off,Last agent on Any Queue,Conversation Score,Standard Routing Default,,,,All Skills Matching,522,,,90,20,Brightspeed,18336927773,Off,Off,8,RPR_Generic_Q,,Play Whisper audio for all Agents,,Off,Off,On,,Saravana
+BRSPD_CD_ASSIST,BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills Matching,-,-,,80%,60 secs,Brightspeed,+1 (833) 692-7773,Off,Off,8sec,RPR_Generic_Q,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,Off,-,Ramya
+TS_NF_CV_NONREG_FDR_PHI,BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills Matching,490,-,,80%,60 secs,Brightspeed,+1 (833) 692-7773,Off,Off,8sec,RPR_Generic_Vendor_Q,-,Play whisper audio for all agents,-,Off,Off,On,-,Ramya
+TS_NF_CD_ADVP_FDR_PHI,BRSPD_Repair_Vendor,"Mandatory, Time-boxed",10 sec,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills Matching,124,-,,80%,60 secs,Brightspeed,,Off,Off,8sec,RPR_Generic_Vendor_Q,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Ramya
+BRSPD_CD_ADVANCED_SUPPORT,BRSPD_Repair_Vendor,Optional,-,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills Matching,12,-,,75%,60 secs,Brightspeed,+1 (833) 692-7773,Off,Off,8sec,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,Off,-,Ramya
+BRSPD_CD_ABUSE_DESK,BRSPD_Repair_Vendor,Optional,-,On,Off,Last Agent On Any Queue,Conversation Score,Standard Routing,,,,All Skills Matching,4,-,,80%,120 secs,Brightspeed,+1 (833) 692-7773,Off,Off,8sec,RPR_ECD_ABUSE_DESK_VMX,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Ramya
+TS_NF_CD_ABUSEVMX_FDR_PHI,BRSPD_Repair_Vendor,Optional,-,On,Off,Last Agent On Any Queue,Conversation score,Standard routing,,,,All Skills Matching,13,-,,80%,86400,Brightspeed,18336927773,Off,Off,8 seconds,RPR_ECD_ABUSE_DESK_VMX,Default Inbound Script,Only play whisper audio if agent is configured for auto-answer,-,Off,On,On,-,Shilpa
+TS_NF_CV_REG_VXI_GUAT,BRSPD_Repair_Vendor,"Mandatory,Time-boxed",10 seconds,On,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,111,-,,90%,20,Brightspeed,18336927773,Off,Off,8 seconds,RPR_Generic_Vendor_Q,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+TS_NF_CV_REG_VXI_PHI,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,89,,,90%,20,Brightspeed,18336927773,off,off,8,RPR_Generic_vendor_Q,_,Play whisper audio for all agents,_,off,off,on,_,Vinod
+TS_NF_CV_NONREG_VXI_GUAT,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,134,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_vendor_Q,,"Play whisper audio for all agents
+",_,off,off,on,_,Vinod
+TS_NF_CV_NONREG_VXI_PHI,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,176,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_vendor_Q,,"Play whisper audio for all agents
+",_,off,off,on,_,Vinod
+TS_NF_CD_ADVP_VXI_GUAT,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,25,,,80%,60,Brightspeed,_,off,off,8,RPR_Generic_vendor_Q,,"Play whisper audio for all agents
+",_,off,off,on,_,Vinod
+TS_NF_CV_DAMAGE_VXI_GUAT,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,25,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_vendor_Q,,"Play whisper audio for all agents
+",_,off,off,on,_,Vinod
+TS_F_CD_SPAN_VXI_GUAT,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,104,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_vendor_Q,,"Play whisper audio for all agents
+",_,off,off,on,_,Vinod
+TS_F_CD_FIBERNC_VXI_USA,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,63,,,80%,60,Brightspeed,18336927773,off,off,8,,,"Play whisper audio for all agents
+",_,off,off,on,,Vinod
+TS_NF_BD_DEFAULT_VXI_GUAT,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,26,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_vendor_Q,,"Play whisper audio for all agents
+",Default,off,off,on,,Vinod
+TS_NF_CD_DEFAULT_VXI_GUAT,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,137,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_vendor_Q,,"Play whisper audio for all agents
+",_,off,off,on,,Vinod
+TS_NF_CD_DEFAULT_VXI_PHI,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,197,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_vendor_Q,,"Play whisper audio for all agents
+",_,off,off,on,,Vinod
+TS_F_BD_FIBER_VXI_GUAT,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,24,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_vendor_Q,,"Play whisper audio for all agents
+",_,off,off,on,,Vinod
+BRSPD_BD_DSOS,CTL_REPAIR_VENDOR,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,0,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_Q,,Only play whisper audio if agent is configured for auto-answer,_,on,off,off,,Vinod
+TS_NF_CV_SPAN_VXI_GUAT,Brspd_repair_vendor,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,123,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_vendor_Q,,Play whisper audio for all agents,_,off,off,on,,Vinod
+BRSPD_CV_NONREG,Brspd_repair_internal,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,0,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_Q,,Only play whisper audio if agent is configured for auto-answer,_,off,off,off,,Vinod
+BRSPD_CD_INT,Brspd_repair_internal,"Mandatory, Time-boxed",10 seconds,on,off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,0,,,80%,60,Brightspeed,18336927773,off,off,8,RPR_Generic_Q,,Only play whisper audio if agent is configured for auto-answer,,on,off,off,,Vinod
+RPR_CBD,CTL_REPAIR_Internal,"Mandatory, Time-boxed",5 seconds,on,off,Last agent on any queue,Conversation Score,Preffered agent routing,10 Seconds,,Standard routing,All Skills Matching,0,,,80%,120,Brightspeed,18336927773,off,off,8,RPR_Generic_CBK_Q,,Only play whisper audio if agent is configured for auto-answer,,on,off,off,,Vinod
+RPR_WFM_MONITOR_HOTLINE,CTL_Repair_Vendor,Optional,-,Off,Off,Last agent on any queue,Conversation Score,Preferred Agent Routing,,,Standard Routing,"Disregard Skills, Next agent",0,NA,,80%,20,Brightspeed,18336927773,Off,Off,20,RPR_WFM_Monitor_Hotline_V2_Q,-,Play whisper audio for all agents,-,On,Off,Off,-,Saravana
+ETHERNET_STATUS_TICKET,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skills Matching,50,"CALL_DISCONNECTED (OPTICAL)
+CANNOT_PULL_ACCOUNT (OPTICAL)
+ESCALATION_REQ (OPTICAL)
+MISDIRECTED_CALL (OPTICAL)
+MISSED_TIMER_WRAP_CODE (OPTICAL)
+REMOTE_TESTING_DONE (OPTICAL)
+STATUS_REQUEST (OPTICAL)
+TICKET_CREATED (OPTICAL)
+TRANSFERRED_TO_OWNER (OPTICAL)",,80%,180,-,-,Off,Off,8,-,-,Play whisper audio for all agents,-,Off,Off,On,-,Saravana
+SA_NA_ER_LO_BSPD_ETHERNET_MAIN,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Priority score,Standard Routing,,,,Best Available Skills,22,NA,,80%,180,-,-,Off,Off,18,-,-,Play whisper audio for all agents,-,Off,Off,On,-,Saravana
+SA_NA_NOC_ONA_ACT,Home,Optional,-,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,0,-,,80%,20,-,-,Off,Off,8,-,-,Play whisper audio for all agents,-,Off,Off,Off,-,Shilpa
+SA_NA_NOC_BSPD_ONA_CARDADD,Lumen,Optional,-,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,11,-,,80%,20,-,-,Off,Off,8,-,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+SA_NA_NOC_ONA_CARDADD,Home,Optional,-,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,0,-,,80%,20,-,-,Off,Off,8,-,-,Play whisper audio for all agents,-,Off,Off,Off,-,Shilpa
+SA_NA_ER_CHANGEMGMT,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation score,Standard routing,,,,"Disregard Skills, next Agent",19,-,,80%,20,Lumen Change Management,18552446468,Off,Off,59 sec,-,-,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+SA_NA_ER_EVENTMGMT,Lumen,"Mandatory,Time-boxed",1 minute,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,"Disregard Skills, next Agent",19,-,,80%,20,Lumen Event Management,18008791200,Off,Off,45 sec,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SA_NA_NOC_Translocal_ Bargained,Lumen,Optional,-,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,0,-,,80%,20,-,-,Off,Off,8 seconds,-,-,Play whisper audio for all agents,-,On,Off,Off,-,Shilpa
+SA_NA_NOC_TRANSLOCAL_NONB,Lumen,Optional,-,Off,Off,Last Agent On any Queue,Conversation score,PreferredAgentRouting - 10 seconds,,,Standard Routing,Best Available skills,-,-,,80%,20,-,-,Off,Off,30 seconds,-,-,Play whisper audio for all agents,-,On,Off,Off,-,Shilpa
+SA_NA_NOC_TEC_COMMXPORT,Lumen,Optional,-,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,Best Available skills,20,-,,80%,20,-,18006691245,Off,Off,30 seconds,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SDO_NA_DS_CR_LCDSOAG,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On any Queue,Conversation score,PreferredAgentRouting - 2 seconds,,,Standard Routing,Best Available skills,8,-,,80%,120,-,-,Off,Off,30 seconds,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SDO_NA_SCA_DS1,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On any Queue,Conversation score,PreferredAgentRouting - 2 seconds,,,Standard Routing,Best Available skills,7,-,,80%,120,-,18666953795,Off,Off,30 seconds,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SDO_NA_SCA_DS3,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On any Queue,Conversation score,PreferredAgentRouting - 2 seconds,,,Standard Routing,Best Available skills,12,-,,80%,120,-,-,Off,Off,30 seconds,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SDO_NA_SCA_TRUNKS,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On any Queue,Conversation score,PreferredAgentRouting - 2 seconds,,,Standard Routing,Best Available skills,9,-,,80%,120,-,-,Off,Off,30 seconds,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+SDO_NA_SCP_LAX_PROJECTS,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On any Queue,Conversation score,PreferredAgentRouting - 2 seconds,,,Standard Routing,Best Available skills,9,-,,80%,120,-,-,Off,Off,30 seconds,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+MM_ACQ_SPANISH,CenturyLink,"Mandatory, Time-boxed",30 seconds,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,Best Available skills,0," -Other
+DSL Decline
+DSL Sale
+Escalation Transfer
+Fiber Sale
+Fiber Voice - DECLINED
+Out of Territory",,80%,60,"
+Brightspeed
+",18336927773,Off,Off,30 seconds,Care_Inqueue_For_Dynamic_Routing_Spanish,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+SDO_SLD_LC_COL,Lumen,"Mandatory, Time-boxed",5 seconds,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,"Disregard Skills, next agent",7,-,,80%,120,Brightspeed,18333632529,Off,Off,30 seconds,SDO_SLD_LC_COL_Q,-,Play whisper audio for all agents,-,Off,On,On,-,Shilpa
+SDO_SLD_LC_COL1,Lumen,"Mandatory, Time-boxed",5 seconds,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,"Disregard Skills, next agent",7,-,,80%,120,Brightspeed,18333632529,Off,Off,30 seconds,SDO_SLD_LC_COL_Q,-,Play whisper audio for all agents,-,Off,On,On,-,Shilpa
+BRSPD_ESPAN,CenturyLink,"Mandatory, Time-boxed",10 seconds,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,Best Available skills,40," -Other
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED
+",,80%,20,-,-,Off,Off,30 seconds,Brspd_Care_Q,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+MM_ACQ_SPANISH(Duplicate of line 204),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Shilpa
+SDO_NA_SCA_DSP_TIRKS,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On any Queue,Conversation score,PreferredAgentRouting - 2 seconds,,,Standard Routing,Best Available skills,6,-,,80%,120,-,-,Off,Off,30 seconds,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Shilpa
+COR_BFIBER,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,Best Available skills,0,-,,80%,60,-,-,Off,Off,8 seconds,Care_Inqueue_For_Dynamic_Routing,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+COR_PO,CenturyLink,"Mandatory, Time-boxed",10 seconds,On,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,Best Available skills,0,-,,80%,60,-,-,Off,Off,8 seconds,Care_Inqueue_For_Dynamic_Routing,Secure Credit Card - AT&TV3,Play whisper audio for all agents,-,Off,Off,On,-,Shilpa
+BRSPD_ESPAN,CenturyLink,"Mandatory, Time-boxed",10 seconds,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,Best Available skills,39," -Other
+DSL Cancel
+DSL Decline
+DSL Sale
+DSL Save
+Escalation Transfer
+Fiber Cancel
+Fiber Sale
+Fiber Save
+Fiber Voice - DECLINED",,80%,20,-,-,Off,Off,30 seconds,Brspd_Care_Q,ServiceNow_New_Popup_Prod,Play whisper audio for all agents,-,Off,Off,On,-,
+BRSPD_DISPATCH,Brspd_Repair_Internal,Optional,-,On,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,23,NA,,80%,20,Brightspeed,18336927773,Off,Off,8 seconds,-,-,Play whisper audio for all agents,-,Off,Off,On,-,
+BRSPD_DISPATCH_CO,Brspd_Repair_Vendor,"Mandatory, Time-boxed",2 minutes,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,23,NA,,80%,20,Brightspeed,18333632216,Off,Off,8 seconds,-,-,Play whisper audio for all agents,-,Off,Off,On,-,
+BRSPD_DISPATCH_PATTERN_HD,Brspd_Repair_Vendor,"Mandatory, Time-boxed",2 minutes,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,16,NA,,80%,20,Brightspeed,18333632544,Off,Off,8 seconds,-,-,Play whisper audio for all agents,-,Off,Off,On,-,
+BRSPD_FIBERSUPPORTDESK,Brspd_Repair_Vendor,"Mandatory, Time-boxed",1 minute,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,26,NA,,80%,20,Brightspeed,18333632216,Off,Off,8 seconds,-,-,Play whisper audio for all agents,-,Off,Off,On,-,
+BRSPD_RAS_VMBOX,Brspd_Repair_Internal,Optional,-,On,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,11,NA,,80%,20,Brightspeed,18336927773,Off,Off,8 seconds,-,-,Play whisper audio for all agents,-,Off,Off,On,-,
+BRSPD_TECHNICALANALYST,Brspd_Repair_Vendor,"Mandatory, Time-boxed",3 minutes,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,15,NA,,80%,20,Brightspeed,18333632216,Off,Off,8 seconds,-,-,Play whisper audio for all agents,-,Off,Off,On,-,
+BSPD_SLED_Care,Lumen,"Mandatory, Time-boxed no early exit",20 seconds,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,"Disregard Skills, next agent",20,"CS-AG
+CS-BAC Ticket
+CS-Billing-Bill/CSR Copy
+CS-Billing-Inquiry
+CS-Billing-Payment
+CS-BRM Call
+CS-Control Center
+CS-Escalation-Take Over
+CS-Internal Agent
+CS-Order
+Unable to verify and/or wrong number",,80%,180,Brightspeed,18333691900,Off,Off,30 seconds,CS_NA_Care_New,Secure Credit Card - AT&TV_Tokengen,Play whisper audio for all agents,-,Off,On,On,-,
+DISP_BRIGHTSPEED,Home,"Mandatory, Time-boxed",2 minutes,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,Best Available skills,54,NA,,80%,20,Brightspeed,-,Off,Off,8 seconds,Dispatch_BRIGHTSPEED_InQueue,-,Play whisper audio for all agents,-,Off,Off,On,-,
+IT_IOC_Critical,Lumen,"Mandatory, Time-boxed",5 seconds,Off,Off,Last Agent On any Queue,Conversation score,Preferred Agent Routing - 10 seconds,,,Standard Routing,All Skills Matching,0,NA,,80%,120,Brightspeed,18668884444,Off,Off,20 seconds,IT_IOC_Critical_Q,-,Play whisper audio for all agents,-,On,Off,Off,-,
+IT_IOC_Network,Lumen,"Mandatory, Time-boxed",5 seconds,Off,Off,Last Agent On any Queue,Conversation score,Standard routing,,,,All Skills Matching,0,NA,,80%,120,Brightspeed,18668884444,Off,Off,20 seconds,IT_IOC_Network_Q,-,Play whisper audio for all agents,-,Off,Off,Off,-,
+IT_IOC_Other,Lumen,"Mandatory, Time-boxed",5 seconds,Off,Off,Last Agent On any Queue,Conversation score,Preferred Agent Routing - 10 seconds,,,Standard Routing,All Skills Matching,0,NA,,80%,120,Brightspeed,18668884444,Off,Off,20 seconds,-,-,Play whisper audio for all agents,-,On,Off,Off,-,
+LAB_SDO_NA_Escalation_Activation,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation score,Preferred Agent Routing - 10 seconds,,,Standard Routing,Best Available skills,0,NA,,80%,20,-,18774538353,Off,Off,30 seconds,-,-,Only play whisper audio if agent is configured for auto-answer,-,On,Off,Off,-,
+NPAM_NA_Ntwk_Implement_Regrooms,Home,Optional,-,Off,Off,Last agent on any queue,Conversation score,Preferred Agent Routing - 10 seconds,,,Standard Routing,All Skills Matching,0,NA,,80%,20,-,-,Off,Off,8 seconds,-,-,Play whisper audio for all agents,-,On,Off,Off,-,
+Q_FCST_Supervisors,Quantum,"Mandatory, Time-boxed",10 seconds,Off,Off,Last agent on any queue,Conversation score,Preferred Agent Routing - 10 seconds,,,Standard Routing,All Skills Matching,0,NA,,80%,20,Brightspeed,18336501918,Off,Off,30 seconds,Quantum Supervisor Esc Line Q,-,Play whisper audio for all agents,-,On,Off,Off,-,
+SA_NA_ER_LO_North_Ethernet_Main,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation score,Standard Routing,,,,Disregard Skill next Agent,0,NA,,80%,20,-,-,Off,Off,30 seconds,-,-,Play whisper audio for all agents,-,Off,Off,Off,-,
+SA_NA_ER_TMNS_Network,Lumen,"Mandatory, Time-boxed",1 minute,Off,Off,Last agent on any queue,Conversation score,Standard Routing,,,,Best Available Skills,0,NA,,80%,20,Lumen,18445812349,Off,Off,30 seconds,-,-,Play whisper audio for all agents,-,Off,Off,Off,-,
+SA_NA_NOC_BSPD_NMC_Broadband,Home,"Mandatory, Time-boxed",2 minutes,Off,Off,Last agent on any queue,Conversation score,Standard Routing,,,,All Skills Matching,40,NA,,80%,20,-,-,Off,Off,15 seconds,SA_NA_NOC_BSPD_NMC_Broadband_Inqueue_New,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,
+SA_NA_NOC_BSPD_NMC_Ethernet,Home,"Mandatory, Time-boxed",2 minutes,Off,Off,Last agent on any queue,Conversation score,Standard Routing,,,,All Skills Matching,26,NA,,80%,20,-,-,Off,Off,30 seconds,-,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,
+SA_NA_NOC_DSL_ONA,Home,Optional,-,Off,Off,Last agent on any queue,Conversation score,Preferred Agent Routing - 10 seconds,,,Standard Routing,All Skills Matching,0,NA,,80%,20,-,-,Off,Off,8 seconds,-,-,Play Whisper Audio for all agents,-,On,Off,Off,-,
+SA_NA_NOC_Ethernet_ONA,Home,Optional,-,Off,Off,Last agent on any queue,Conversation score,Standard Routing,,,,All Skills Matching,3,NA,,80%,20,-,-,Off,Off,8 seconds,-,-,Play Whisper Audio for all agents,-,Off,Off,On,-,
+SA_NA_NOC_Infra_DSL_Repair,Home,Optional,-,Off,Off,Last agent on any queue,Conversation score,Standard Routing,,,,All Skills Matching,0,NA,,80%,20,-,-,Off,Off,8 seconds,-,-,Play Whisper Audio for all agents,-,Off,Off,Off,-,
+SA_NA_NOC_Infra_Ethernet_Repair,Home,Optional,-,Off,Off,Last agent on any queue,Conversation score,Standard Routing,,,,All Skills Matching,2,NA,,80%,20,-,-,Off,Off,8 seconds,-,-,Play Whisper Audio for all agents,-,Off,Off,On,-,
+SA_NA_NOC_Translocal_ Bargained,Lumen,Optional,-,Off,Off,Last agent on any queue,Conversation score,Standard Routing,,,,All Skills Matching,0,NA,,80%,20,-,-,Off,Off,8 seconds,-,-,Play Whisper Audio for all agents,-,On,Off,Off,-,
+SA_NA_NOC_VNRC_Ericsson,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing - 10 seconds,,,Standard routing,Disregard Skill next Agent,0,NA,,80%,20,-,18008300722,Off,Off,30,-,-,Only play whisper audio if agent is configured for auto-answer,-,On,Off,Off,-,
+SA_NA_NOC_VNRC_PEAC,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,0,0,,80,20,,18008300722,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,Off,,
+SA_NA_NOC_VNRC_SS7_MOC_Surv,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,10 Sec,,Standard routing,Disregard Skill next Agent,0,0,,80,20,,18008300722,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,On,Off,Off,,
+SA_NA_NOC_VNRC_SS7_TranslationProv,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,0,0,,80,20,,18008300722,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,Off,,
+SA_NA_NOC_VNRC_Switch,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,0,0,,80,20,,18008300722,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,Off,,
+SA_NA_NOC_VNRC_TSARG,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,10 Sec,,Standard routing,Disregard Skill next Agent,0,0,,80,20,,18008300722,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,On,Off,Off,,
+SDO_INCS,Lumen,"Mandatory,Time-boxed",5 Sec,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skill Matching,0,0,,80,120,Lumen,18882187132,Off,Off,20,,,Play Whisper Audio for all agents,,Off,Off,Off,,
+SDO_LARG,Lumen,"Mandatory,Time-boxed",5 Sec,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,10 Sec,,Standard routing,All Skill Matching,0,0,,80,120,Lumen,18008300722,Off,Off,30,,,Play Whisper Audio for all agents,,On,Off,Off,,
+SDO_NA_Alarm_Mon_CTAC,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,0,0,,80,20,,,Off,Off,30,,,Play Whisper Audio for all agents,,On,Off,Off,,
+SDO_NA_BCM_CTAC,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,0,0,,80,20,,,Off,Off,30,,,Play Whisper Audio for all agents,,On,Off,Off,,
+SDO_NA_BSL_MOE_Prov,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,10 Sec,,Standard routing,Disregard Skill next Agent,0,0,,80,20,,,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,On,Off,Off,,
+SDO_NA_Bvoip_NSDI_Local_Resale,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,0,0,,80,20,,,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,Off,,
+SDO_NA_CDP_TestTurnUp,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,20,0,,80,120,,,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,off,Off,On,,
+SDO_NA_CDP_TestTurnUp_Techsupport,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,20,0,,80,120,,,off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,On,,
+SDO_NA_CR_SAS_Services,Home,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skill Matching,7,0,,80,120,,,Off,Off,59,,,Play Whisper Audio for all agents,,Off,Off,On,,
+SDO_NA_CS_Status_CTAC,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,0,0,,80,20,,,Off,Off,30,,,Play Whisper Audio for all agents,,On,Off,Off,,
+SDO_NA_IP_Office_CTAC,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,0,0,,80,20,,,Off,Off,30,,,Play Whisper Audio for all agents,,On,Off,Off,,
+SDO_NA_Nortel_CTAC,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,0,0,,80,20,,,Off,Off,30,,,Play Whisper Audio for all agents,,On,Off,Off,,
+SDO_NA_SDWAN_Meraki_Activation,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,0,0,,80,20,,18774538353,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,Off,,
+SDO_NA_ShoreTel2_CTAC,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,0,0,,80,20,,,Off,Off,30,,,Play Whisper Audio for all agents,,On,Off,Off,,
+SDO_NA_TAC_AvayaCM_CTAC,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,0,0,,80,20,,,Off,Off,30,,,Play Whisper Audio for all agents,,On,Off,Off,,
+SDO_NA_TAC_Mitel_CTAC,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,0,0,,80,20,,,Off,Off,30,,,Play Whisper Audio for all agents,,On,Off,Off,,
+SDO_NA_Tech_Help_CTAC,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,0,0,,80,20,,,Off,Off,30,,,Play Whisper Audio for all agents,,On,Off,Off,,
+SDO_NA_TF_OTHER,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skill Matching,0,0,,80,30,Tollfree Other,18008607300,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,Off,,
+SDO_NA_TMNS_SHW_TEMS,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,10 Sec,,Standard routing,Disregard Skill next Agent,0,0,,80,20,,18777257380,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,On,Off,Off,,
+SDO_NA_TRN_C20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SDO_NA_TRN_E_DMS_100,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Best Available Skills,9,0,,80,120,,,Off,Off,59,,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,On,,
+SDO_NA_WHS_CSIE_All,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,0,,,90,20,,18664342555,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,Off,,
+SDO_NA_WHS_DS1,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,35,"W-ASR Billing Issue
+W-ASR Circuit/Rider Query
+W-ASR Completion Query
+W-ASR Errored PON
+W-ASR FOC Status
+W-ASR Jeop Query
+W-ASR Meetpoint
+W-ASR Mis-Routed Call
+W-ASR Miscellaneous
+W-ASR Order Status
+W-ASR Technician Call
+W-ASR Transfer to Repair
+W-ASR Transfer to W-LSR Care",,80,180,,18664342555,Off,Off,59,SDO_NA_WHS_InQueue,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,On,,
+SDO_NA_WHS_Frame,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,35,"W-ASR Billing Issue
+W-ASR Circuit/Rider Query
+W-ASR Completion Query
+W-ASR Errored PON
+W-ASR FOC Status
+W-ASR Jeop Query
+W-ASR Meetpoint
+W-ASR Mis-Routed Call
+W-ASR Miscellaneous
+W-ASR Order Status
+W-ASR Technician Call
+W-ASR Transfer to Repair
+W-ASR Transfer to W-LSR Care",,80,180,,18664342555,Off,Off,59,SDO_NA_WHS_InQueue,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,On,,
+SDO_NA_WHS_Switched,Lumen,"Mandatory,Time-boxed",1 Min,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,2 Sec,,Standard routing,Best Available Skills,34,"W-ASR Billing Issue
+W-ASR Circuit/Rider Query
+W-ASR Completion Query
+W-ASR Errored PON
+W-ASR FOC Status
+W-ASR Jeop Query
+W-ASR Meetpoint
+W-ASR Mis-Routed Call
+W-ASR Miscellaneous
+W-ASR Order Status
+W-ASR Technician Call
+W-ASR Transfer to Repair
+W-ASR Transfer to W-LSR Care",,80,180,,18664342555,Off,Off,59,SDO_NA_WHS_InQueue,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,On,,
+SDO_NROC,Lumen,"Mandatory,Time-boxed",5 Sec,Off,Off,Last agent on any queue,Conversation Score,PreferredAgent Routing,10 Sec,,Standard routing,All Skill Matching,0,0,,80,120,Brightspeed,18774110118,Off,Off,30,SDO_NROC_Q,,Play Whisper Audio for all agents,,On,Off,Off,,
+SDO_SLD_LQ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SLS_NA_SSC_Sales_Enablement,Lumen,"Mandatory,Time-boxed",4 MIns,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,58,0,,80,20,Brightspeed,18333691900,Off,Off,30,,,Only play whisper audio if agent is configured for auto-answer,,Off,Off,On,,
+TS_F_BD_FIBER_VXI_USA,BRSPD_Repair_Vendor,"Mandatory,Time-boxed",10 Sec,On,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skill Matching,62,0,,80,60,Brightspeed,18336927773,Off,Off,8,,,Play Whisper Audio for all agents,,Off,Off,On,,
+TS_NF_BD_DATA_FDR_PHI,BRSPD_Repair_Vendor,"Mandatory,Time-boxed",10 Sec,On,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,All Skill Matching,152,0,,80,60,Brightspeed,18336927773,Off,Off,8,,,Play Whisper Audio for all agents,,Off,Off,On,,
+TSC_4GWireless,Lumen,"Mandatory,Time-boxed",45 Sec,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,69,0,,80,180,Brightspeed,18336927773,Off,Off,20,TSC_0630_2000_Mon_Sat_New_Schedule_Q,,Play Whisper Audio for all agents,,Off,On,On,,Saravana
+TSC_BOSS_COPPER_PROG,Lumen,"Mandatory,Time-boxed",30 Sec,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,71,0,,80,180,Brightspeed,18336927773,Off,Off,20,TSC_0630_2000_Mon_Sat_New_Schedule_Q,,Play Whisper Audio for all agents,,Off,On,On,,Saravana
+TSC_BOSS_FIBER_STLD,Quantum,"Mandatory,Time-boxed",45 Sec,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,18,0,,80,180,Brightspeed,18336927773,Off,Off,30,TSC_0630_2000_Mon_Sat_New_Schedule_Q,,Play Whisper Audio for all agents,,Off,On,On,,Saravana
+TSC_ENS_ASSG,Lumen,"Mandatory,Time-boxed",10 Sec,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,0,0,,80,180,Brightspeed,18336927773,Off,Off,20,TSC_0630_2000_Mon_Sat_New_Schedule_Q,,Play Whisper Audio for all agents,,Off,Off,Off,,Saravana
+TSC_ENS_ASSG_Special,Lumen,"Mandatory,Time-boxed",10 Sec,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,0,0,,80,180,Brightspeed,18336927773,Off,Off,20,TSC_0630_2000_Mon_Sat_New_Schedule_Q,,Play Whisper Audio for all agents,,Off,Off,Off,,Saravana
+TSC_ENS_DLOR,Lumen,"Mandatory,Time-boxed",10 Sec,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,0,0,,80,180,Brightspeed,18336927773,Off,Off,20,TSC_0630_2000_Mon_Sat_New_Schedule_Q,,Play Whisper Audio for all agents,,Off,Off,Off,,Saravana
+TSC_ENS_PROG,Lumen,"Mandatory,Time-boxed",10 Sec,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,0,0,,80,180,Brightspeed,18336927773,Off,Off,20,TSC_0630_2000_Mon_Sat_New_Schedule_Q,,Play Whisper Audio for all agents,,Off,Off,Off,,Saravana
+TSC_ENS_SOS,Lumen,"Mandatory,Time-boxed",10 Sec,Off,Off,Last agent on any queue,Conversation Score,Standard Routing,,,,Disregard Skill next Agent,0,0,,80,180,Brightspeed,18336927773,Off,Off,20,TSC_0630_2000_Mon_Sat_New_Schedule_Q,,Play Whisper Audio for all agents,,Off,Off,Off,,Saravana
+WHLS_LSR_Tier2_Support,Lumen,"Mandatory,Time-boxed",1 min,Off,Off,Last agent on any queue,Priority score,PreferredAgent Routing,2 sec,,Standard routing,Best Available Skills,5,"W-LSR Access Line Freeze
+W-LSR Cancel Port
+W-LSR CSR
+W-LSR ESHOP Migration Issue
+W-LSR FOC Update
+W-LSR Mis-routed Call End User
+W-LSR Mis-Routed Call Internal
+W-LSR Miscellaneous
+W-LSR Pending Port Activation
+W-LSR PON Error
+W-LSR PON Past Due
+W-LSR PON Status
+W-LSR Snapback
+W-LSR SOA Corrections
+W-LSR Tier 2 Support",,80%,120,-,-,Off,Off,50,SDO_WHS_NEAC_CLEC_Inqueue,-,Only play whisper audio if agent is configured for auto-answer,-,Off,Off,On,-,Saravana
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,t541D?i3!~F+,,,,,,

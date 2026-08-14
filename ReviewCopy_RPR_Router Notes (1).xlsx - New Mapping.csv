@@ -1,0 +1,103 @@
+See tab,RouteGroup/Reason Group,Old Queues,Consolidated Queue,CCAI Skill,,HOOPs
+RPR_ECD,"RPR_ECD
+RPR_ECD_STATUS
+RPR_ECD_ONBD
+RPR_ECD_REPEAT
+RPR_ECD_GPON","
+TS_NF_CD_DATA_FDR_PHI
+TS_NF_CD_DATA_VXI_PHI
+TS_NF_CD_DATA_VXI_GUAT
+",Tech Support Residential Copper Data,TS_RES_COPPER_DATA,,"Kevin/Chirag
+
+Unless stated here, you will need to check the relevant tab"
+RPR_ECD_ADVANCED_PRODUCT,RPR_ECD_ADVANCED_PRODUCT,"TS_NF_CD_ADVP_FDR_PHI
+TS_NF_CD_ADVP_VXI_GUAT",Tech Support Copper Residential Advanced Products,TS_RES_COPPER_ADVPRODUCTS,,
+RPR_ENS_CTL_ON,RPR_ENS_CTL_ON,"TS_NF_CD_DATA_FDR_PHI
+TS_NF_CD_ADVP_FDR_PHI
+TS_NF_CD_DATA_VXI_GUAT",Tech Support Copper Residential Advanced Products,TS_RES_COPPER_ADVPRODUCTS,"[Lucy 6 Aug] Updating to match tab: from API, BRSPD_Dynamic_Routing_Targets_Updated0610.xlsx
+was:
+Q: Tech Support Residential Copper Data
+S: TS_RES_COPPER_DATA",
+(RPR_ECV)PERCENT_CABLE_BRSPD,RPR_ECV,"TS_NF_CV_DAMAGE_FDR_PHI
+TS_NF_CV_DAMAGE_VXI_GUAT",Tech Support Non Customer Damage,TS_Damage,,
+RPR_ECV_REG,RPR_ECV_REG,"TS_NF_CD_DATA_FDR_PHI
+TS_NF_CD_DATA_VXI_PHI
+TS_NF_CD_DATA_VXI_GUAT",Tech Support Residential Voice Regulated,TS_RES_COPPER_VOICE_PRIORITY,"[Lucy 6 Aug] Updating to match tab: from API, BRSPD_Dynamic_Routing_Targets_Updated0610.xlsx
+was:
+Q: Tech Support Residential Copper Data
+S: TS_RES_COPPER_DATA",
+RPR_ECV_NONREG,"RPR_ECV_NONREG
+RPR_ECV_STATUS 
+RPR_ECV_NONREG_TRANSFER ","TS_NF_CV_NONREG_FDR_PHI
+TS_NF_CV_NONREG_VXI_GUAT
+TS_NF_CV_NONREG_VXI_PHI",Tech Support Residential Copper Voice,TS_RES_COPPER_VOICE,,
+BRSPD_BD_FBR,BRSPD_BD_FBR,"TS_F_BD_FIBER_VXI_GUAT
+TS_F_BD_FIBER_FDR_PHI",Tech Support Business Fiber,TS_BUS_FIBER,,
+RPR_EBD,"RPR_EBD 
+RPR_EBD_DSC
+RPR_EBD_GOV
+RPR_EBD_GPON
+RPR_EBV_GPON","TS_NF_BD_DATA_FDR_PHI
+TS_NF_BD_DATA_VXI_GUAT",Tech Support Business Copper Data,TS_BUS_COPPER_DATA,,
+RPR_EBV_GENERAL,"RPR_EBV_GENERAL 
+RPR_EBV_GOV
+RPR_EBV_SBHB","TS_NF_BV_VOICE_FDR_PHI
+TS_NF_BV_VOICE_VXI_GUAT",Tech Support Business Copper Voice,TS_BUS_COPPER_VOICE,,
+RPR_ECD_SPANISH,RPR_ECD_SPANISH,TS_NF_CD_SPAN_VXI_GUAT,Tech Support Residential Copper Spanish Data,TS_RES_COPPER_DATA_SPANISH,,
+RPR_ECV_SPANISH,RPR_ECV_SPANISH,TS_NF_CV_SPAN_VXI_GUAT,Tech Support Residential Copper Spanish Voice,TS_RES_COPPER_VOICE_SPANISH,,
+RPR_FCD_SPANISH,RPR_FCD_SPANISH,"TS_F_CD_FIBER_VXI_GUAT
+TS_F_CD_FIBER_VXI_PHI
+TS_F_CD_FIBER_FDR_PHI",Tech Support Residential Fiber,TS_RES_FIBER,,
+RPR_NFCD_SPANISH,RPR_NFCD_SPANISH,"TS_NF_CD_DATA_VXI_GUAT
+TS_NF_CD_DATA_VXI_PHI
+TS_NF_CD_DATA_FDR_PHI",Tech Support Residential Copper Data,TS_RES_COPPER_DATA,,
+RPR_NFCV_SPANISH,RPR_NFCV_SPANISH,"TS_NF_CV_NONREG_VXI_GUAT
+TS_NF_CV_NONREG_VXI_PHI
+TS_NF_CV_NONREG_FDR_PHI",Tech Support Residential Copper Voice,TS_RES_COPPER_VOICE,,
+BRSPD SBFBR,BRSPD SBFBR,"TS_F_BD_FIBER_VXI_USA
+(old queue name: BRSPD_BD_BRSPD Fiber)",Tech Support Business Fiber USA,TS_BUS_FIBER,[Lucy 13 July] Added as part of Production bug fix 10 July,
+BRSPD SBFBR,BRSPD SBFBR,"TS_F_BD_FIBER_VXI_GUAT
+ TS_F_BD_FIBER_FDR_PHI
+(old queue name: BRSPD_BD_BRSPD Fiber)",Tech Support Business Fiber,TS_BUS_FIBER,as above,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+BRSPD_FBR,,,,,,
+,SP_BRSPD_FBR,TS_F_CD_SPAN_VXI_GUAT,Tech Support Residential Fiber Spanish,TS_RES_FIBER_SPANISH,"Refer to Transfer to Queue, ACD, Spanish for conditional routing",
+,,,,,,
+"If
+State = ""NC"" or 
+State = ""OH"" 
+& Schedule = Open
+
+DF parameter name:
+serviceAddress_state",BRSPD_FBR,TS_F_CD_FIBERNC_VXI_USA,Tech Support Residential Fiber VXI USA,TS_RES_FIBER_NC.OH,"Refer to Transfer to Queue, ACD, Spanish for conditional routing",
+"If
+State = ""NC"" or 
+State = ""OH""
+
+& Schedule = closed",,,"
+Tech Support Residential Fiber",,,
+Else,,"TS_F_CD_FIBER_VXI_GUAT
+TS_F_CD_FIBER_VXI_PHI
+TS_F_CD_FIBER_FDR_PHI",Tech Support Residential Fiber,TS_RES_FIBER,,
+Default,Default,TS_NF_BD_DATA_FDR_PHI,Tech Support Business Copper Data,TS_BUS_COPPER_DATA,,
+,,,,,,
+,,,,,,
+,,,,,,
+,,,,,,
+Default RES,DEFAULT RES,"TS_NF_CD_DEFAULT_FDR_PHI
+TS_NF_CD_DEFAULT_VXI_GUAT
+TS_NF_CD_DEFAULT_VXI_PHI",NOT required in CCaaS - see Queue Information tab genesys-queues-lobs (1).xlsx,"Tech Support Residential Copper Data - Queue
+",TS_RES_COPPER_DATA ,
+Default BUS,DEFAULT BUS,"TS_NF_BD_DEFAULT_FDR_PHI
+TS_NF_BD_DEFAULT_VXI_GUAT",NOT required in CCaaS - see Queue Information tab genesys-queues-lobs (1).xlsx,"Tech Support Business Copper Data - Queue
+",TS_BUS_COPPER_DATA ,
+,,,,,,
+,,,,,,
+,,,,,,
+REMOVE,,,,,,
+RPR_DATA_ADVANCED_PRODUCT,RPR_DATA_ADVANCED_PRODUCT,BRSPD_BD_DSOS,"BRSPD_BD_DSOS - tab Line 173 Queue Information
+
+genesys-queues-lobs (1).xlsx",Travis Williams Need to doublecheck if being used by Brightspeed,[Lucy 11 June] Question sent to Brightspeed asking for new queue/skill name,

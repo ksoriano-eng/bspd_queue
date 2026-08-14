@@ -1,0 +1,104 @@
+RouteIntent,RouteGroup,Old Queue name,Old Skill name,New Queue Name (API Data Table ),New Skill Name (API Data Table ),Schedule,,,,,,
+BRSPDSLS,G CSC BRSPD BILL,BRSPD_1,"MM_ABP_BRSPD1, MM_ABP_BRSPD2",Care Fiber Residential,"ABP Fiber Care1, ABP Fiber Care2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+BRSPDCAN,G CSC BRSPD RET,BRSPD_2b,"MM_Saves_BRSPD1, MM_Saves_BRSPD2",Saves Fiber Residential,"Saves Fiber1, Saves Fiber 2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+BRSPDBILL,G CSC BRSPD BILL,BRSPD_1,"MM_ABP_BRSPD1, MM_ABP_BRSPD2",Care Fiber Residential,"ABP Fiber Care1, ABP Fiber Care2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+BRSPDPAY,G CSC BRSPD PAY,BRSPD_1,"MM_ABP_BRSPD1, MM_ABP_BRSPD2",Care Fiber Residential,"ABP Fiber Care1, ABP Fiber Care2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+BRSPDMOV,G CSC BRSPD RET,BRSPD_2b,"MM_Saves_BRSPD1, MM_Saves_BRSPD2",Saves Fiber Residential,"Saves Fiber1, Saves Fiber 2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+BRSPDCHG,G CSC BRSPD CHG,BRSPD_2a,"MM_SO2a_BRSPD1, MM_SO2a_BRSPD2",Care SO Fiber,"SO Fiber Care1, SO Fiber Care2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+BRSPDPEND,G CSC BRSPD PEND,COR_BFIBER,"MM_ELQ_BRSPD1, MM_ELQ_BRSPD2",COR Pending Order Fiber Residential,"COR PO Fiber1,COR PO Fiber2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+BRSPDGEN,G CSC BRSPD GEN,BRSPD_1,"MM_ABP_BRSPD1, MM_ABP_BRSPD2",Care Fiber Residential,"ABP Fiber Care1, ABP Fiber Care2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+BRSPDNEW,G CSC BRSPD NEW,MM_ACQ,"MM_ACQ1, MM_ACQ2",Sales Prospect New Service Residential ,"Prospect1, Prospect2", 7am to 10 pm CST All the days,,,,,,
+GDISCLCRES,G CSC ENS RET,MM_ENS_2b,"MM_eRET2b1, MM_eRET2b2, MM_eRET2b3",Saves Copper Residential,"Saves Copper1, Saves Copper2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GDISCLCSMBUS,G SBG ENS RET,SBG_ENS_UNIV,"SBG_ENS_Saves1, SBG_ENS_Saves2",BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+GBILLLCRES,G CSC ENS BILLOTH,MM_ENS_1,"MM_eABP1, MM_eABP2",Care Copper Residential ,"ABP Copper Care1, ABP Copper Care2
+","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GBILLLCSMBUS,G SBG ENS BILL,SBG_ENS_UNIV,"SBG_ENS_Care1, SBG_ENS_Care2",BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+GPAYLCRES,G CSC ENS PAY,MM_ENS_1,"MM_eABP1, MM_eABP2",Care Copper Residential ,"ABP Copper Care1, ABP Copper Care2
+","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GPAYLCSMBUS,G SBG ENS CFS,SBG_ENS_UNIV,CFS_SB_ENS_CTL,BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+GMOVELCRES,G CSC ENS RET,MM_ENS_2b,"MM_eRET2b1, MM_eRET2b2, MM_eRET2b3",Saves Copper Residential,"Saves Copper1, Saves Copper2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GMOVELCSMBUS,G SBG ENS RET,SBG_ENS_UNIV,"SBG_ENS_Saves1, SBG_ENS_Saves2",BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+GMYACCTLCRES,G CSC ENS GEN,MM_ENS_1,"MM_eABP1, MM_eABP2",Care Copper Residential ,"ABP Copper Care1, ABP Copper Care2
+","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GMYACCTLCSMBUS,G SBG ENS CARE,SBG_ENS_UNIV,"SBG_ENS_Care1, SBG_ENS_Care2",BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+SBGNEW,G SBG ENS ACQ,BUS_ACQ, - ,BUS_VXI_Acquisition, - ,7am to 7pm CST Mon-Fri,,,,,,
+GCHGACCTLCRES,G CSC ENS CHG,MM_ENS_2a,"MM_eSO2a1, MM_eSO2a2, MM_eSO2a3",Sales & Service Copper Upgrade Residential,"SO Copper Sales1,SO Copper Sales2", 7am to 10 pm CST All the days,,,,,,
+GCHGACCTLCSMBUS,G SBG ENS CARE,SBG_ENS_UNIV,"SBG_ENS_Care1, SBG_ENS_Care2",BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+GDIFFLCRES,G CSC ENS DIFF,MM_ENS_1,"MM_NoPlay, MM_NoPlay_OVF",Care No Play Residential ,"No Play Care1, No Play Care2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GDIFFLCSMBUS,G SBG ENS CARE,SBG_ENS_UNIV,"SBG_ENS_Care1, SBG_ENS_Care2",BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+GPENDLCRES,G CSC ENS PEND,COR_PO,"MM_eELQ_Only, MM_eELQ_Only2",COR Pending Order Copper Residential,"COR PO Copper1, COR PO Copper2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GPENDLCSMBUS,G SBG ENS PEND,SBG_ENS_UNIV,MM_eSB ELQ_1,BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+SPBRSPDSLS,G CSC BRSPD SPAN,BRSPD_1,"BF_eSpan_1, BF_eSpan_1_OVF",Care Fiber Residential Spanish,"ABP Fiber Care Spanish1,ABP Fiber Care Spanish2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+SPBRSPDCAN,G CSC BRSPD RET SPAN,BRSPD_2b,"BF_eSpan_2b, BF_eSpan_2b_OVF",Saves Fiber Residential Spanish,"Saves Fiber Spanish1, Saves Fiber Spanish2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+SPBRSPDBILL,G CSC BRSPD BILL SPAN,BRSPD_1,"BF_eSpan_1, BF_eSpan_1_OVF",Care Fiber Residential Spanish,"ABP Fiber Care Spanish1,ABP Fiber Care Spanish2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+SPBRSPDPAY,G CSC BRSPD PAY SPAN,BRSPD_1,"BF_eSpan_1, BF_eSpan_1_OVF",Care Fiber Residential Spanish,"ABP Fiber Care Spanish1,ABP Fiber Care Spanish2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+SPBRSPDMOV,G CSC BRSPD RET SPAN,BRSPD_2b,"BF_eSpan_2b, BF_eSpan_2b_OVF",Saves Fiber Residential Spanish,"Saves Fiber Spanish1, Saves Fiber Spanish2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+SPBRSPDCHG,G CSC BRSPD CHG SPAN,BRSPD_2a,"BF_eSpan_2a, BF_eSpan_2a_OVF",Sales & Service SO Fiber Sales Spanish ,"SO Fiber Sales Spanish1, SO Fiber Sales Spanish2",7am to 10 PM CST all teh days,,,,,,
+SPBRSPDGEN,G CSC BRSPD GEN SPAN,BRSPD_1,"BF_eSpan_1, BF_eSpan_1_OVF",Care Fiber Residential Spanish,"ABP Fiber Care Spanish1,ABP Fiber Care Spanish2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+SPBRSPDNEW,G CSC ENS SPAN NEW,CSC_CC_Sales_VXI_GUA_Span,MM_Spanish_ACQ,Sales Prospect New Service Residential Spanish,"Prospect Spanish1, Prospect Spanish2", 7am to 10 pm CST All the days,,,,,,
+GSPDISCLCRES,G CSC ENS SPAN RET,MM_ENS_2b,"ESpan_2b, ESpan_2b_OVF",Saves Copper Spanish,"Saves Copper Spanish1, Saves Copper Spanish2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GSPDISCLCSMBUS,G SBG ENS SPAN,SBG_ENS_UNIV,SBG_ENS_SPAN_CTL,BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+GSPBILLLCRES,G CSC ENS SPAN BILL,MM_ENS_1,"ESpan_1, ESpan_1_OVF",Care Copper Residential Spanish,"ABP Copper Care Spanish1,ABP Copper Care Spanish2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GSPBILLLCSMBUS,G SBG ENS SPAN,SBG_ENS_UNIV,SBG_ENS_SPAN_CTL,BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+GSPPAYLCRES,G CSC ENS SPAN PAY,MM_ENS_1,"ESpan_1, ESpan_1_OVF",Care Copper Residential Spanish,"ABP Copper Care Spanish1,ABP Copper Care Spanish2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GSPPAYLCSMBUS,G SBG ENS CFS SPAN,SBG_ENS_UNIV,SBG_ENS_SPAN_CTL,BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+GSPMOVELCRES,G CSC ENS SPAN RET,MM_ENS_2b,"ESpan_2b, ESpan_2b_OVF",Saves Copper Spanish,"Saves Copper Spanish1, Saves Copper Spanish2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GSPMOVELCSMBUS,G SBG ENS SPAN,SBG_ENS_UNIV,SBG_ENS_SPAN_CTL,BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+GSPCHGACCTLCRES,G CSC ENS SPAN CHG,MM_ENS_2a,"ESpan_2a, ESpan_2a_OVF",Sales & Service SO Copper Sales Spanish,"SO Copper Sales Spanish1, SO Copper Sales Spanish2",7am to 10 pm CST All the days,,,,,,
+GSPCHGACCTLCSMBUS,G SBG ENS SPAN,SBG_ENS_UNIV,SBG_ENS_SPAN_CTL,BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+GSPDIFFLCRES,G CSC ENS SPAN DIFF,MM_ENS_2b,"ESpan_2b, ESpan_2b_OVF",Saves Copper Spanish,"Saves Copper Spanish1, Saves Copper Spanish2","7am to 7pm CST Mon-Fri, 7am to 4 pm CST Sat &Sun",,,,,,
+GSPDIFFLCSMBUS,G SBG ENS SPAN,SBG_ENS_UNIV,SBG_ENS_SPAN_CTL,BUS_VXI_Care, - ,7am to 7pm CST Mon-Fri,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+ADD ENTRIES FROM RPR_ROUTER,,,,,,,,,,,,
+RPR_ECD,"RPR ECD, RPR ECD STATUS, RPR ECD ONBD, RPR ECD REPEAT, RPR ECD GPON","
+TS_NF_CD_DATA_FDR_PHI
+TS_NF_CD_DATA_VXI_PHI
+TS_NF_CD_DATA_VXI_GUAT",,Tech Support Residential Copper Data,TS_RES_COPPER_DATA,,,,,,,
+RPR_ECD_ADVANCED_PRODUCT,RPR_ECD_ADVANCED_PRODUCT,"TS_NF_CD_ADVP_FDR_PHI
+TS_NF_CD_ADVP_VXI_GUAT",,Tech Support Copper Residential Advanced Products,TS_RES_COPPER_ADVPRODUCTS,,,,,,,
+RPR_ENS_CTL_ON,RPR_ENS_CTL_ON,"TS_NF_CD_DATA_FDR_PHI
+TS_NF_CD_ADVP_FDR_PHI
+TS_NF_CD_DATA_VXI_GUAT",,Tech Support Copper Residential Advanced Products,TS_RES_COPPER_ADVPRODUCTS,,Queue & Skill confirmed by Lisa,,,,,
+RPR_ECV,(RPR_ECV)PERCENT_CABLE_BRSPD,"TS_NF_CV_DAMAGE_FDR_PHI
+TS_NF_CV_DAMAGE_VXI_GUAT",,Tech Support Non Customer Damage,TS_Damage,,,,,,,
+RPR_ECV_REG,RPR_ECV_REG,"TS_NF_CV_REG_FDR_PHI
+TS_NF_CV_REG_VXI_PHI
+TS_NF_CV_REG_VXI_GUAT",,Tech Support Residential Voice Regulated,"
+TS_RES_COPPER_VOICE_PRIORITY
+",,Skill confirmed by Lisa,,,,,
+RPR_ECV_NONREG,"RPR ECV NONREG, RPR ECV STATUS, RPR ECV NONREG TRANSFER","TS_NF_CV_NONREG_FDR_PHI
+TS_NF_CV_NONREG_VXI_GUAT
+TS_NF_CV_NONREG_VXI_PHI",,Tech Support Residential Copper Voice,TS_RES_COPPER_VOICE,,,,,,,
+BRSPD_BD_FBR,BRSPD_BD_FBR,"TS_F_BD_FIBER_VXI_GUAT
+TS_F_BD_FIBER_FDR_PHI",,Tech Support Business Fiber,TS_BUS_FIBER,,,,,,,
+RPR_EBD,"RPR EBD, RPR EBD DSC, RPR EBD GOV, RPR EBD GPON, RPR EBV GPON","TS_NF_BD_DATA_FDR_PHI
+TS_NF_BD_DATA_VXI_GUAT",,Tech Support Business Copper Data,TS_BUS_COPPER_DATA,,,,,,,
+RPR_EBV_GENERAL,"RPR EBV GENERAL, RPR EBV GOV, RPR EBV SBHB","TS_NF_BV_VOICE_FDR_PHI
+TS_NF_BV_VOICE_VXI_GUAT",,Tech Support Business Copper Voice,TS_BUS_COPPER_VOICE,,,,,,,
+RPR_ECD_SPANISH,RPR_ECD_SPANISH,TS_NF_CD_SPAN_VXI_GUAT,Tech Support Residential Copper Spanish Data,Tech Support Residential Copper Spanish Data,TS_RES_COPPER_DATA_SPANISH,,,,,,,
+RPR_ECV_SPANISH,RPR_ECV_SPANISH,TS_NF_CV_SPAN_VXI_GUAT,,Tech Support Residential Copper Spanish Voice,TS_RES_COPPER_VOICE_SPANISH,,,,,,,
+RPR_FCD_SPANISH,RPR_FCD_SPANISH,"TS_F_CD_FIBER_VXI_GUAT
+TS_F_CD_FIBER_VXI_PHI
+TS_F_CD_FIBER_FDR_PHI",,Tech Support Residential Fiber,TS_RES_FIBER,,,,,,,
+RPR_NFCD_SPANISH,RPR_NFCD_SPANISH,"TS_NF_CD_DATA_VXI_GUAT
+TS_NF_CD_DATA_VXI_PHI
+TS_NF_CD_DATA_FDR_PHI",,Tech Support Residential Copper Data,TS_RES_COPPER_DATA,,,,,,,
+RPR_NFCV_SPANISH,RPR_NFCV_SPANISH,"TS_NF_CV_NONREG_VXI_GUAT
+TS_NF_CV_NONREG_VXI_PHI
+TS_NF_CV_NONREG_FDR_PHI",,Tech Support Residential Copper Voice,TS_RES_COPPER_VOICE,,,,,,,
+SP_BRSPD_FBR,SP_BRSPD_FBR,TS_F_CD_SPAN_VXI_GUAT,,Tech Support Residential Fiber Spanish,TS_RES_FIBER_SPANISH,,,,,,,
+BRSPD_FBR,BRSPD_FBR,TS_F_CD_FIBERNC_VXI_USA,,Tech Support Residential Fiber VXI USA,TS_RES_FIBER_NC.OH,,,,,,,
+BRSPD_FBR,BRSPD_FBR,"TS_F_CD_FIBER_VXI_GUAT
+TS_F_CD_FIBER_VXI_PHI
+TS_F_CD_FIBER_FDR_PHI",,Tech Support Residential Fiber,TS_RES_FIBER,,,,,,,
+DEFAULT RES,Default RES,"TS_NF_CD_DEFAULT_FDR_PHI
+TS_NF_CD_DEFAULT_VXI_GUAT
+TS_NF_CD_DEFAULT_VXI_PHI",,Tech Support Residential Copper Data,TS_RES_COPPER_DATA,,,,,,,
+DEFAULT BUS,Default BUS,"TS_NF_BD_DEFAULT_FDR_PHI
+TS_NF_BD_DEFAULT_VXI_GUAT",,Tech Support Business Copper Data,TS_BUS_COPPER_DATA,,,,,,,
+BRSPD SBFBR,BRSPD SBFBR,"
+TS_F_BD_FIBER_VXI_USA",BRSPD_BD_BRSPD Fiber,Tech Support Business Fiber USA,TS_BUS_FIBER,,,,,,,
+BRSPD SBFBR,BRSPD SBFBR,"TS_F_BD_FIBER_VXI_GUAT
+TS_F_BD_FIBER_FDR_PHI
+",BRSPD_BD_BRSPD Fiber,Tech Support Business Fiber,TS_BUS_FIBER,,,,,,,
